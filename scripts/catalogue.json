@@ -1,0 +1,4350 @@
+{
+ "note": "Canonical AWS service names with aliases and icon keys. Names follow the icon package and AWS's own pages as of the dates in references/research-log.md. Status is NOT recorded here, except the lifecycle stage copied from AWS's tables: see the service register.",
+ "icon_release": "2026-07-31",
+ "services": [
+  {
+   "name": "Amazon Elastic Compute Cloud (Amazon EC2)",
+   "category": "Compute",
+   "aliases": [
+    "Amazon EC2",
+    "EC2",
+    "Elastic Compute Cloud",
+    "EC2 instance",
+    "EC2 instances"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-EC2",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon EC2 Auto Scaling",
+   "category": "Compute",
+   "aliases": [
+    "EC2 Auto Scaling",
+    "Auto Scaling group",
+    "Auto Scaling groups",
+    "ASG"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-EC2-Auto-Scaling",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Lambda",
+   "category": "Compute",
+   "aliases": [
+    "Lambda",
+    "Lambda function",
+    "Lambda functions",
+    "Lambda Event Functions"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Lambda",
+   "icon_kind": "service",
+   "note": "[v] 2026-11-18 What's New: 'Lambda Event Functions (formerly Lambda functions)' when customer-managed runtimes launched; 'custom runtimes' renamed 'bring your own language'. Check which name the audience uses.",
+   "curated": true
+  },
+  {
+   "name": "AWS Fargate",
+   "category": "Containers",
+   "aliases": [
+    "Fargate"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Fargate",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Batch",
+   "category": "Compute",
+   "aliases": [
+    "Batch"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Batch",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS App Runner",
+   "category": "Compute",
+   "aliases": [
+    "App Runner"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-App-Runner",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "March 31, 2026",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "AWS Elastic Beanstalk",
+   "category": "Compute",
+   "aliases": [
+    "Elastic Beanstalk",
+    "Beanstalk"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elastic-Beanstalk",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Lightsail",
+   "category": "Compute",
+   "aliases": [
+    "Lightsail"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Lightsail",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Outposts rack",
+   "category": "Compute",
+   "aliases": [
+    "Outposts",
+    "Outposts rack",
+    "Outposts racks"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Outposts-rack",
+   "icon_kind": "service",
+   "note": "[v] 2026-09-10 What's New: second-generation single-rack Outposts announced.",
+   "curated": true
+  },
+  {
+   "name": "AWS Local Zones",
+   "category": "Compute",
+   "aliases": [
+    "Local Zone",
+    "Local Zones"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Local-Zones",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Wavelength",
+   "category": "Compute",
+   "aliases": [
+    "Wavelength"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Wavelength",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Parallel Computing Service",
+   "category": "Compute",
+   "aliases": [
+    "PCS",
+    "AWS PCS"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Parallel-Computing-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Elastic VMware Service (Amazon EVS)",
+   "category": "Compute",
+   "aliases": [
+    "Amazon EVS",
+    "EVS",
+    "Elastic VMware Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Elastic-VMware-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Elastic Container Service (Amazon ECS)",
+   "category": "Containers",
+   "aliases": [
+    "Amazon ECS",
+    "ECS",
+    "Elastic Container Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Elastic-Container-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon ECS Gateway",
+   "category": "Containers",
+   "aliases": [
+    "ECS Gateway"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Elastic-Container-Service",
+   "icon_kind": "service",
+   "note": "[v] 2026-10-20 What's New: managed ingress for ECS services (provisions and manages Application Load Balancers). No icon of its own: ECS icon plus label.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Elastic Kubernetes Service (Amazon EKS)",
+   "category": "Containers",
+   "aliases": [
+    "Amazon EKS",
+    "EKS",
+    "Elastic Kubernetes Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Elastic-Kubernetes-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Elastic Container Registry (Amazon ECR)",
+   "category": "Containers",
+   "aliases": [
+    "Amazon ECR",
+    "ECR",
+    "Elastic Container Registry"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Elastic-Container-Registry",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Red Hat OpenShift Service on AWS (ROSA)",
+   "category": "Containers",
+   "aliases": [
+    "ROSA",
+    "Red Hat OpenShift Service on AWS"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Red-Hat-OpenShift-Service-on-AWS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Simple Storage Service (Amazon S3)",
+   "category": "Storage",
+   "aliases": [
+    "Amazon S3",
+    "S3",
+    "Simple Storage Service",
+    "S3 bucket",
+    "S3 buckets"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Storage-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon S3 Glacier",
+   "category": "Storage",
+   "aliases": [
+    "S3 Glacier",
+    "Glacier",
+    "S3 Glacier Deep Archive"
+   ],
+   "old_names": [
+    "Amazon Glacier"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Storage-Service-Glacier",
+   "icon_kind": "service",
+   "note": "[v] 'Amazon S3 Glacier Direct' (vault-based) is in maintenance since 2025-10-07 and S3 Glacier Select since 2024-07-25 (General Reference); data in S3 Glacier storage classes is a separate question: check the S3 documentation.",
+   "curated": true
+  },
+  {
+   "name": "Amazon S3 Vectors",
+   "category": "Storage",
+   "aliases": [
+    "S3 Vectors",
+    "S3 vector bucket",
+    "vector bucket"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Storage-Service_S3-Vectors",
+   "icon_kind": "resource",
+   "note": "[v] Generally available 2025-12-02 (What's New); expanded to 17 more Regions 2026-03-31; hybrid search 2026-11-16. Resource icon only (Res_Amazon-Simple-Storage-Service_S3-Vectors).",
+   "curated": true
+  },
+  {
+   "name": "Amazon S3 Tables",
+   "category": "Storage",
+   "aliases": [
+    "S3 Tables",
+    "table bucket",
+    "table buckets"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Storage-Service_S3-Tables",
+   "icon_kind": "resource",
+   "note": "[v] Up to 100,000 tables per table bucket (2026-12-08 What's New). Resource icon only.",
+   "curated": true
+  },
+  {
+   "name": "Amazon S3 Files",
+   "category": "Storage",
+   "aliases": [
+    "S3 Files"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Storage-Service_S3-Files",
+   "icon_kind": "resource",
+   "note": "[v] Announced 2026-04-07 (What's New): S3 buckets accessible as file systems. Resource icon only.",
+   "curated": true
+  },
+  {
+   "name": "Amazon S3 Express One Zone",
+   "category": "Storage",
+   "aliases": [
+    "S3 Express One Zone",
+    "directory bucket"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Storage-Service_S3-Express-One-Zone",
+   "icon_kind": "resource",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Elastic Block Store (Amazon EBS)",
+   "category": "Storage",
+   "aliases": [
+    "Amazon EBS",
+    "EBS",
+    "Elastic Block Store"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Elastic-Block-Store",
+   "icon_kind": "service",
+   "note": "[v] 2026-11-30 What's New: multi-Availability Zone volumes, Adaptive Volumes (pay for storage used), TRIM on all volume types.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Elastic File System (Amazon EFS)",
+   "category": "Storage",
+   "aliases": [
+    "Amazon EFS",
+    "EFS",
+    "Elastic File System"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-EFS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon FSx",
+   "category": "Storage",
+   "aliases": [
+    "FSx",
+    "FSx for Windows File Server"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-FSx",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon FSx for NetApp ONTAP",
+   "category": "Storage",
+   "aliases": [
+    "FSx for ONTAP",
+    "FSxN"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-FSx-for-NetApp-ONTAP",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon FSx for Lustre",
+   "category": "Storage",
+   "aliases": [
+    "FSx for Lustre"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-FSx-for-Lustre",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Backup",
+   "category": "Storage",
+   "aliases": [
+    "Backup"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Backup",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Elastic Disaster Recovery",
+   "category": "Storage",
+   "aliases": [
+    "Elastic Disaster Recovery",
+    "AWS DRS",
+    "DRS"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elastic-Disaster-Recovery",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Storage Gateway",
+   "category": "Storage",
+   "aliases": [
+    "Storage Gateway"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Storage-Gateway",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Snow Family",
+   "category": "Storage",
+   "aliases": [
+    "Snowball Edge",
+    "Snow Family"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "AWS Snowball Edge"
+   ],
+   "icon": "AWS-Snowball",
+   "icon_kind": "service",
+   "note": "[v] AWS Snowball Edge is in the shutdown table (end of support 2025-11-12); Snowball Edge Compute/Storage Optimized moved to maintenance 2025-11-07. Check the current Snow Family page.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Aurora",
+   "category": "Databases",
+   "aliases": [
+    "Aurora",
+    "Aurora PostgreSQL",
+    "Aurora MySQL",
+    "Aurora Serverless"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Aurora",
+   "icon_kind": "service",
+   "note": "[v] Aurora PostgreSQL database branching, MySQL cluster groups and data groups announced as Preview 2026-12-02 (What's New).",
+   "curated": true
+  },
+  {
+   "name": "Amazon Aurora DSQL",
+   "category": "Databases",
+   "aliases": [
+    "Aurora DSQL",
+    "DSQL"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Aurora",
+   "icon_kind": "service",
+   "note": "[v] GA 2025-05-27; change data capture GA 2026-07-08; multi-Region peering across continents 2026-11-19; always-online major version upgrades in Preview 2026-12-08. Uses the Amazon Aurora icon (no DSQL icon in the package).",
+   "curated": true
+  },
+  {
+   "name": "Amazon Relational Database Service (Amazon RDS)",
+   "category": "Databases",
+   "aliases": [
+    "Amazon RDS",
+    "RDS",
+    "Relational Database Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-RDS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon RDS Custom for Oracle",
+   "category": "Databases",
+   "aliases": [
+    "RDS Custom for Oracle"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-RDS",
+   "icon_kind": "service",
+   "note": "[v] Sunset: end of support 2027-03-31 (General Reference).",
+   "curated": true,
+   "lifecycle": {
+    "stage": "sunset",
+    "announced": "March 31, 2026",
+    "end_of_support": "March 31, 2027"
+   }
+  },
+  {
+   "name": "Amazon DynamoDB",
+   "category": "Databases",
+   "aliases": [
+    "DynamoDB",
+    "DynamoDB global tables"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-DynamoDB",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon ElastiCache",
+   "category": "Databases",
+   "aliases": [
+    "ElastiCache",
+    "ElastiCache for Valkey",
+    "ElastiCache for Redis OSS"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-ElastiCache",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon MemoryDB",
+   "category": "Databases",
+   "aliases": [
+    "MemoryDB"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-MemoryDB",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon DocumentDB (with MongoDB compatibility)",
+   "category": "Databases",
+   "aliases": [
+    "DocumentDB",
+    "Amazon DocumentDB"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-DocumentDB",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Neptune",
+   "category": "Databases",
+   "aliases": [
+    "Neptune",
+    "Neptune Analytics"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Neptune",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Keyspaces (for Apache Cassandra)",
+   "category": "Databases",
+   "aliases": [
+    "Keyspaces"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Keyspaces",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Timestream",
+   "category": "Databases",
+   "aliases": [
+    "Timestream",
+    "Timestream for InfluxDB",
+    "Timestream for LiveAnalytics"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Timestream",
+   "icon_kind": "service",
+   "note": "[v] Timestream for LiveAnalytics is in maintenance (2025-06-20 announcement); Timestream for InfluxDB is the named alternative.",
+   "curated": true
+  },
+  {
+   "name": "AWS Database Migration Service (AWS DMS)",
+   "category": "Databases",
+   "aliases": [
+    "AWS DMS",
+    "DMS",
+    "Database Migration Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Database-Migration-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Quantum Ledger Database (Amazon QLDB)",
+   "category": "Databases",
+   "aliases": [
+    "QLDB"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] Shutdown 2025-07-31 (General Reference). No QLDB icon in the package: do not draw it.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "July 31, 2025"
+   }
+  },
+  {
+   "name": "Amazon Redshift",
+   "category": "Analytics",
+   "aliases": [
+    "Redshift",
+    "Redshift Serverless"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Redshift",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Athena",
+   "category": "Analytics",
+   "aliases": [
+    "Athena"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Athena",
+   "icon_kind": "service",
+   "note": "[v] 'Amazon Athena powered by DuckDB' announced in Preview 2026-12-01 (What's New).",
+   "curated": true
+  },
+  {
+   "name": "AWS Glue",
+   "category": "Analytics",
+   "aliases": [
+    "Glue",
+    "Glue Data Catalog",
+    "Glue ETL"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Glue",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Lake Formation",
+   "category": "Analytics",
+   "aliases": [
+    "Lake Formation"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Lake-Formation",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon EMR",
+   "category": "Analytics",
+   "aliases": [
+    "EMR",
+    "EMR Serverless"
+   ],
+   "old_names": [
+    "Amazon Elastic MapReduce"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-EMR",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon OpenSearch Service",
+   "category": "Analytics",
+   "aliases": [
+    "OpenSearch",
+    "OpenSearch Service",
+    "OpenSearch Serverless"
+   ],
+   "old_names": [
+    "Amazon Elasticsearch Service",
+    "Elasticsearch Service"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-OpenSearch-Service",
+   "icon_kind": "service",
+   "note": "[v] 2026-11-29 What's New: trillion-scale vector search; 2026-10-28: time series collections for the next generation of OpenSearch Serverless. Old name Elasticsearch Service [u].",
+   "curated": true
+  },
+  {
+   "name": "Amazon Kinesis Data Streams",
+   "category": "Analytics",
+   "aliases": [
+    "Kinesis Data Streams",
+    "Kinesis"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Kinesis-Data-Streams",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Data Firehose",
+   "category": "Analytics",
+   "aliases": [
+    "Data Firehose",
+    "Firehose"
+   ],
+   "old_names": [
+    "Amazon Kinesis Data Firehose",
+    "Kinesis Data Firehose"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Data-Firehose",
+   "icon_kind": "service",
+   "note": "Old name [u].",
+   "curated": true
+  },
+  {
+   "name": "Amazon Managed Service for Apache Flink",
+   "category": "Analytics",
+   "aliases": [
+    "Managed Service for Apache Flink",
+    "Amazon MSF"
+   ],
+   "old_names": [
+    "Amazon Kinesis Data Analytics",
+    "Kinesis Data Analytics"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Managed-Service-for-Apache-Flink",
+   "icon_kind": "service",
+   "note": "[v] 'Amazon Kinesis Data Analytics for SQL' reached end of support 2026-01-27 (shutdown table).",
+   "curated": true
+  },
+  {
+   "name": "Amazon Managed Streaming for Apache Kafka (Amazon MSK)",
+   "category": "Analytics",
+   "aliases": [
+    "Amazon MSK",
+    "MSK",
+    "MSK Express brokers",
+    "MSK Serverless"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Managed-Streaming-for-Apache-Kafka",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon DataZone",
+   "category": "Analytics",
+   "aliases": [
+    "DataZone"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-DataZone",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon SageMaker",
+   "category": "Analytics",
+   "aliases": [
+    "SageMaker Unified Studio",
+    "SageMaker Lakehouse"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-SageMaker",
+   "icon_kind": "service",
+   "note": "[v] aws.amazon.com/products (2026-12-09): 'Amazon SageMaker' = the data, analytics and AI centre (Unified Studio); 'Amazon SageMaker AI' = build, train and deploy models. Two listings, two icons.",
+   "curated": true
+  },
+  {
+   "name": "Amazon SageMaker AI",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "SageMaker AI",
+    "SageMaker endpoint",
+    "SageMaker HyperPod"
+   ],
+   "old_names": [
+    "Amazon SageMaker (ML service)"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-SageMaker-AI",
+   "icon_kind": "service",
+   "note": "[v] Features SageMaker AI A2I, Clarify, Debugger, GeoSpatial, Ground Truth, Model Monitor, Role Manager, Studio Lab entered maintenance 2026-06-30; Profiler is in sunset (end of support 2027-06-30).",
+   "curated": true
+  },
+  {
+   "name": "AWS Clean Rooms",
+   "category": "Analytics",
+   "aliases": [
+    "Clean Rooms"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Clean-Rooms",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Entity Resolution",
+   "category": "Analytics",
+   "aliases": [
+    "Entity Resolution"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Entity-Resolution",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Data Exchange",
+   "category": "Analytics",
+   "aliases": [
+    "Data Exchange"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Data-Exchange",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Quick Sight",
+   "category": "Business Applications",
+   "aliases": [
+    "Quick Sight",
+    "QuickSight",
+    "Amazon Quick Sight",
+    "Amazon QuickSight"
+   ],
+   "old_names": [
+    "Amazon QuickSight",
+    "Amazon Quick Sight"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Quick",
+   "icon_kind": "service",
+   "note": "[v] 2026-11-09 What's New: 'Amazon Quick Sight, the business intelligence capability in Quick, is now AWS Quick Sight'. The package has no separate QuickSight icon: use the Quick icon.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Simple Queue Service (Amazon SQS)",
+   "category": "Application Integration",
+   "aliases": [
+    "Amazon SQS",
+    "SQS",
+    "Simple Queue Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Queue-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Simple Notification Service (Amazon SNS)",
+   "category": "Application Integration",
+   "aliases": [
+    "Amazon SNS",
+    "SNS",
+    "Simple Notification Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Notification-Service",
+   "icon_kind": "service",
+   "note": "[v] SNS Message Data Protection moved to maintenance 2026-03-31.",
+   "curated": true
+  },
+  {
+   "name": "Amazon EventBridge",
+   "category": "Application Integration",
+   "aliases": [
+    "EventBridge",
+    "EventBridge Scheduler",
+    "EventBridge Pipes",
+    "event bus"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-EventBridge",
+   "icon_kind": "service",
+   "note": "[v] 2026-09-24 What's New: event buses relaunched; the older bus is now called 'Custom event bus - classic'. 2026-01-29: 1 MB event payload.",
+   "curated": true
+  },
+  {
+   "name": "AWS Step Functions",
+   "category": "Application Integration",
+   "aliases": [
+    "Step Functions"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Step-Functions",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon MQ",
+   "category": "Application Integration",
+   "aliases": [
+    "MQ"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-MQ",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA)",
+   "category": "Application Integration",
+   "aliases": [
+    "MWAA",
+    "Managed Workflows for Apache Airflow"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Managed-Workflows-for-Apache-Airflow",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon AppFlow",
+   "category": "Application Integration",
+   "aliases": [
+    "AppFlow"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-AppFlow",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS AppSync",
+   "category": "Application Integration",
+   "aliases": [
+    "AppSync"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-AppSync",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS B2B Data Interchange",
+   "category": "Application Integration",
+   "aliases": [
+    "B2B Data Interchange"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-B2B-Data-Interchange",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon API Gateway",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "API Gateway",
+    "REST API",
+    "HTTP API"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-API-Gateway",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Virtual Private Cloud (Amazon VPC)",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Amazon VPC",
+    "VPC",
+    "Virtual Private Cloud"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Virtual-Private-Cloud",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Elastic Load Balancing",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "ELB",
+    "Application Load Balancer",
+    "ALB",
+    "Network Load Balancer",
+    "NLB",
+    "Gateway Load Balancer",
+    "GWLB"
+   ],
+   "old_names": [
+    "Classic Load Balancer"
+   ],
+   "label_aliases": [],
+   "icon": "Elastic-Load-Balancing",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Route 53",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Route 53",
+    "Route53",
+    "Route 53 Resolver"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Route-53",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon CloudFront",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "CloudFront"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-CloudFront",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Global Accelerator",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Global Accelerator"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Global-Accelerator",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Transit Gateway",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Transit Gateway",
+    "TGW"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Transit-Gateway",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Cloud WAN",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Cloud WAN"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Cloud-WAN",
+   "icon_kind": "service",
+   "note": "[v] 2026-12-02 What's New: Policy Dry Run.",
+   "curated": true
+  },
+  {
+   "name": "AWS Direct Connect",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Direct Connect",
+    "DX"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Direct-Connect",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Interconnect",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "AWS Interconnect - last mile",
+    "Interconnect last mile",
+    "Interconnect multicloud"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Interconnect",
+   "icon_kind": "service",
+   "note": "[v] 'AWS Interconnect - last mile' GA with Megaport 2026-12-04 and with AT&T 2026-11-30 (What's New).",
+   "curated": true
+  },
+  {
+   "name": "AWS Site-to-Site VPN",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Site-to-Site VPN",
+    "site-to-site VPN"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Site-to-Site-VPN",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Client VPN",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Client VPN"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Client-VPN",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS PrivateLink",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "PrivateLink",
+    "interface endpoint",
+    "VPC endpoint",
+    "gateway endpoint"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-PrivateLink",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon VPC Lattice",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "VPC Lattice"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-VPC-Lattice",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Cloud Map",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Cloud Map"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Cloud-Map",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS App Mesh",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "App Mesh"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-App-Mesh",
+   "icon_kind": "service",
+   "note": "[v] Full shutdown: end of support 2026-09-30 (General Reference). Do not draw it; take the alternative from the App Mesh documentation.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "September 30, 2026"
+   }
+  },
+  {
+   "name": "AWS Verified Access",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "Verified Access"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Verified-Access",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Network Firewall",
+   "category": "Security Identity",
+   "aliases": [
+    "Network Firewall"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Network-Firewall",
+   "icon_kind": "service",
+   "note": "[v] 2026-06-22 What's New: new default stateful action for new firewall policies.",
+   "curated": true
+  },
+  {
+   "name": "AWS WAF",
+   "category": "Security Identity",
+   "aliases": [
+    "WAF",
+    "web ACL"
+   ],
+   "old_names": [
+    "AWS WAF Classic"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-WAF",
+   "icon_kind": "service",
+   "note": "[v] AWS WAF Classic shutdown 2026-10-07. 2026-11-23: automated discovery and protection for LLM, MCP and A2A endpoints using Bedrock Guardrails.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "October 7, 2026"
+   }
+  },
+  {
+   "name": "AWS Shield",
+   "category": "Security Identity",
+   "aliases": [
+    "Shield",
+    "Shield Advanced"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Shield",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Firewall Manager",
+   "category": "Security Identity",
+   "aliases": [
+    "Firewall Manager"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Firewall-Manager",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Application Recovery Controller (ARC)",
+   "category": "Networking Content Delivery",
+   "aliases": [
+    "ARC",
+    "Application Recovery Controller",
+    "routing controls"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Application-Recovery-Controller",
+   "icon_kind": "service",
+   "note": "[v] The ARC Readiness Check feature moved to maintenance 2026-03-31 (the General Reference lists that feature only).",
+   "curated": true
+  },
+  {
+   "name": "AWS Identity and Access Management (IAM)",
+   "category": "Security Identity",
+   "aliases": [
+    "IAM",
+    "IAM role",
+    "IAM roles",
+    "IAM policy"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Identity-and-Access-Management",
+   "icon_kind": "service",
+   "note": "[v] 2026-12-01 What's New: agent and workload identity support in Preview.",
+   "curated": true
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "category": "Security Identity",
+   "aliases": [
+    "IAM Identity Center"
+   ],
+   "old_names": [
+    "AWS Single Sign-On",
+    "AWS SSO"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-IAM-Identity-Center",
+   "icon_kind": "service",
+   "note": "Old name [u].",
+   "curated": true
+  },
+  {
+   "name": "Amazon Cognito",
+   "category": "Security Identity",
+   "aliases": [
+    "Cognito",
+    "Cognito user pool",
+    "Cognito identity pool"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Cognito",
+   "icon_kind": "service",
+   "note": "[v] Cognito Sync is in maintenance (2026-06-30).",
+   "curated": true
+  },
+  {
+   "name": "AWS Organizations",
+   "category": "Management Tools",
+   "aliases": [
+    "Organizations",
+    "service control policy",
+    "SCP"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Organizations",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Control Tower",
+   "category": "Management Tools",
+   "aliases": [
+    "Control Tower",
+    "landing zone"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Control-Tower",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Resource Access Manager",
+   "category": "Security Identity",
+   "aliases": [
+    "Resource Access Manager",
+    "RAM"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Resource-Access-Manager",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Directory Service",
+   "category": "Security Identity",
+   "aliases": [
+    "AWS Managed Microsoft AD",
+    "Directory Service"
+   ],
+   "old_names": [
+    "AWS Simple AD"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-Directory-Service",
+   "icon_kind": "service",
+   "note": "[v] 'AWS Directory Service - Simple AD' is in maintenance (2026-06-30).",
+   "curated": true
+  },
+  {
+   "name": "AWS Key Management Service (AWS KMS)",
+   "category": "Security Identity",
+   "aliases": [
+    "AWS KMS",
+    "KMS",
+    "KMS key",
+    "customer managed key"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Key-Management-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS CloudHSM",
+   "category": "Security Identity",
+   "aliases": [
+    "CloudHSM"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CloudHSM",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Secrets Manager",
+   "category": "Security Identity",
+   "aliases": [
+    "Secrets Manager"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Secrets-Manager",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Certificate Manager (ACM)",
+   "category": "Security Identity",
+   "aliases": [
+    "ACM",
+    "Certificate Manager"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Certificate-Manager",
+   "icon_kind": "service",
+   "note": "[v] 2026-11-29 What's New: ACM plans, Essentials and Pro, generally available.",
+   "curated": true
+  },
+  {
+   "name": "AWS Private Certificate Authority",
+   "category": "Security Identity",
+   "aliases": [
+    "Private CA",
+    "AWS Private CA"
+   ],
+   "old_names": [
+    "AWS Certificate Manager Private CA"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-Private-Certificate-Authority",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Security Hub",
+   "category": "Security Identity",
+   "aliases": [
+    "Security Hub",
+    "Security Hub CSPM"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Security-Hub",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon GuardDuty",
+   "category": "Security Identity",
+   "aliases": [
+    "GuardDuty",
+    "GuardDuty AI Protection"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-GuardDuty",
+   "icon_kind": "service",
+   "note": "[v] 'Amazon GuardDuty AI Protection for AWS AI workloads' introduced 2026-07-14 (What's New).",
+   "curated": true
+  },
+  {
+   "name": "Amazon Inspector",
+   "category": "Security Identity",
+   "aliases": [
+    "Inspector"
+   ],
+   "old_names": [
+    "Amazon Inspector Classic"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Inspector",
+   "icon_kind": "service",
+   "note": "[v] Inspector Classic reached end of support 2026-05-20.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "May 20, 2026"
+   }
+  },
+  {
+   "name": "Amazon Macie",
+   "category": "Security Identity",
+   "aliases": [
+    "Macie"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Macie",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Detective",
+   "category": "Security Identity",
+   "aliases": [
+    "Detective"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Detective",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Security Lake",
+   "category": "Security Identity",
+   "aliases": [
+    "Security Lake"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Security-Lake",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Verified Permissions",
+   "category": "Security Identity",
+   "aliases": [
+    "Verified Permissions"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Verified-Permissions",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Audit Manager",
+   "category": "Security Identity",
+   "aliases": [
+    "Audit Manager"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Audit-Manager",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2026-03-31 (closed to new customers).",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "March 31, 2026",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "AWS Assurance",
+   "category": "Security & Identity",
+   "aliases": [
+    "Assurance"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] GA 2026-12-01 (What's New): AI-powered compliance service, 15+ frameworks, 4,000+ controls. No icon in the package: plain labelled tile (Audit Manager is a different, maintenance-stage service).",
+   "curated": true
+  },
+  {
+   "name": "AWS Artifact",
+   "category": "Security Identity",
+   "aliases": [
+    "Artifact"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Artifact",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Security Incident Response",
+   "category": "Security Identity",
+   "aliases": [
+    "Security Incident Response"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Security-Incident-Response",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Payment Cryptography",
+   "category": "Security Identity",
+   "aliases": [
+    "Payment Cryptography"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Payment-Cryptography",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Signer",
+   "category": "Security Identity",
+   "aliases": [
+    "Signer"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Signer",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS CloudTrail",
+   "category": "Management Tools",
+   "aliases": [
+    "CloudTrail",
+    "CloudTrail Lake"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CloudTrail",
+   "icon_kind": "service",
+   "note": "[v] CloudTrail Lake is in maintenance (2026-03-31).",
+   "curated": true
+  },
+  {
+   "name": "Amazon CloudWatch",
+   "category": "Management Tools",
+   "aliases": [
+    "CloudWatch",
+    "CloudWatch Logs",
+    "CloudWatch alarms",
+    "Application Signals"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-CloudWatch",
+   "icon_kind": "service",
+   "note": "[v] 'Amazon CloudWatch Omni' appears in 2026-12-01 What's New (agent experiments, agent cost, SLOs); not verified further.",
+   "curated": true
+  },
+  {
+   "name": "AWS Config",
+   "category": "Management Tools",
+   "aliases": [
+    "Config",
+    "Config rules"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Config",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Systems Manager",
+   "category": "Management Tools",
+   "aliases": [
+    "Systems Manager",
+    "SSM",
+    "Session Manager",
+    "Parameter Store"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Systems-Manager",
+   "icon_kind": "service",
+   "note": "[v] Application Manager (2026-06-30), Change Manager and Incident Manager (2025-11-07) are in maintenance.",
+   "curated": true
+  },
+  {
+   "name": "AWS CloudFormation",
+   "category": "Management Tools",
+   "aliases": [
+    "CloudFormation"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CloudFormation",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Cloud Development Kit (AWS CDK)",
+   "category": "Developer Tools",
+   "aliases": [
+    "AWS CDK",
+    "CDK"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Cloud-Development-Kit",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Infrastructure Composer",
+   "category": "Developer Tools",
+   "aliases": [
+    "Infrastructure Composer"
+   ],
+   "old_names": [
+    "AWS Application Composer"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-Infrastructure-Composer",
+   "icon_kind": "service",
+   "note": "[v] Standalone console end of support 2026-12-07 (sunset table); visual authoring stays in the AWS Toolkit for Visual Studio Code.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "sunset",
+    "announced": "September 29, 2026",
+    "end_of_support": "December 7, 2026"
+   }
+  },
+  {
+   "name": "AWS Service Catalog",
+   "category": "Management Tools",
+   "aliases": [
+    "Service Catalog"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Service-Catalog",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Trusted Advisor",
+   "category": "Management Tools",
+   "aliases": [
+    "Trusted Advisor"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Trusted-Advisor",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Well-Architected Tool",
+   "category": "Management Tools",
+   "aliases": [
+    "Well-Architected Tool"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Well-Architected-Tool",
+   "icon_kind": "service",
+   "note": "[v] 2026-10-01 What's New: AWS Well-Architected Agent in Preview.",
+   "curated": true
+  },
+  {
+   "name": "AWS Health",
+   "category": "Management Tools",
+   "aliases": [
+    "AWS Health Dashboard",
+    "Health Dashboard"
+   ],
+   "old_names": [
+    "AWS Personal Health Dashboard"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-Health-Dashboard",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Resilience Hub",
+   "category": "Management Tools",
+   "aliases": [
+    "Resilience Hub"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Resilience-Hub",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Fault Injection Service",
+   "category": "Developer Tools",
+   "aliases": [
+    "Fault Injection Service",
+    "FIS"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Fault-Injection-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Resource Explorer",
+   "category": "Management Tools",
+   "aliases": [
+    "Resource Explorer"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Resource-Explorer",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS User Notifications",
+   "category": "Management Tools",
+   "aliases": [
+    "User Notifications"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-User-Notifications",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Chatbot",
+   "category": "Management Tools",
+   "aliases": [
+    "Amazon Q Developer in chat applications"
+   ],
+   "old_names": [
+    "AWS Chatbot"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-Chatbot",
+   "icon_kind": "service",
+   "note": "[v] 2025-02-26 What's New: 'AWS Chatbot is now named Amazon Q Developer'. The icon file is still AWS-Chatbot. Check the current console name.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Managed Grafana",
+   "category": "Management Tools",
+   "aliases": [
+    "Managed Grafana",
+    "Grafana"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Managed-Grafana",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Managed Service for Prometheus",
+   "category": "Management Tools",
+   "aliases": [
+    "Managed Service for Prometheus",
+    "AMP"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Managed-Service-for-Prometheus",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS X-Ray",
+   "category": "Developer Tools",
+   "aliases": [
+    "X-Ray"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-X-Ray",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Distro for OpenTelemetry",
+   "category": "Management Tools",
+   "aliases": [
+    "ADOT"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Distro-for-OpenTelemetry",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Compute Optimizer",
+   "category": "Management Tools",
+   "aliases": [
+    "Compute Optimizer"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Compute-Optimizer",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Cost Explorer",
+   "category": "Cloud Financial Management",
+   "aliases": [
+    "Cost Explorer"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Cost-Explorer",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Budgets",
+   "category": "Cloud Financial Management",
+   "aliases": [
+    "Budgets"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Budgets",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Cost and Usage Report",
+   "category": "Cloud Financial Management",
+   "aliases": [
+    "Cost and Usage Report",
+    "CUR"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Cost-and-Usage-Report",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Savings Plans",
+   "category": "Cloud Financial Management",
+   "aliases": [
+    "Savings Plans"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Savings-Plans",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Ops Agent",
+   "category": "Management Tools",
+   "aliases": [
+    "Ops Agent"
+   ],
+   "old_names": [
+    "AWS DevOps Agent",
+    "DevOps Agent"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-DevOps-Agent",
+   "icon_kind": "service",
+   "note": "[v] 2026-12-02 What's New: 'AWS Ops Agent (formerly AWS DevOps Agent)'. The icon file is still AWS-DevOps-Agent. Amazon DevOps Guru is in sunset (end of support 2027-09-29).",
+   "curated": true
+  },
+  {
+   "name": "AWS Ops Agent for FinOps",
+   "category": "Cloud Financial Management",
+   "aliases": [
+    "Ops Agent for FinOps"
+   ],
+   "old_names": [
+    "AWS FinOps Agent",
+    "FinOps Agent"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-FinOps-Agent",
+   "icon_kind": "service",
+   "note": "[v] 2026-12-02 What's New: 'AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent)'. The icon file is still AWS-FinOps-Agent.",
+   "curated": true
+  },
+  {
+   "name": "AWS Continuum",
+   "category": "Security Identity",
+   "aliases": [
+    "Continuum",
+    "AWS Continuum for penetration testing",
+    "AWS Continuum for security"
+   ],
+   "old_names": [
+    "AWS Security Agent"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-Security-Agent",
+   "icon_kind": "service",
+   "note": "[v] AWS Continuum announced 2026-06-17; 'AWS Continuum for penetration testing, formerly AWS Security Agent' GA 2026-12-01; other Continuum parts (agents, threats, software supply chain, web app) are Preview or Gated Preview. The icon file is still AWS-Security-Agent.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Bedrock",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Bedrock",
+    "Amazon Bedrock Guardrails",
+    "Bedrock Guardrails",
+    "Bedrock Knowledge Bases",
+    "Knowledge Bases for Amazon Bedrock",
+    "Bedrock Managed Knowledge Base",
+    "Managed Knowledge Base",
+    "Bedrock Managed Agents",
+    "Bedrock Data Automation",
+    "Bedrock Flows",
+    "Bedrock Prompt Management",
+    "Bedrock cross-Region inference"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Bedrock",
+   "icon_kind": "service",
+   "note": "[v] New Bedrock console 2026-12-07; Bedrock Gateway and smart routing in Gated Preview 2026-12-01; Guardrails cross-account safeguards GA 2026-04-03, stateful guardrails Gated Preview 2026-11-29; 'Amazon Bedrock Managed Knowledge Base' GA 2026-06-17 (managed RAG); 'Bedrock Managed Agents, powered by OpenAI' Preview 2026-09-29. Guardrails, Knowledge Bases, Data Automation and Flows have no icon of their own: Bedrock icon plus label.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Bedrock Agents Classic",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Bedrock Agents",
+    "Agents for Amazon Bedrock"
+   ],
+   "old_names": [
+    "Amazon Bedrock Agents"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Bedrock",
+   "icon_kind": "service",
+   "note": "[v] 'Amazon Bedrock Agents (launched November 2023) is now Amazon Bedrock Agents Classic' and in maintenance from 2026-06-30 (closed to new customers).",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "June 30, 2026",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Amazon Bedrock AgentCore",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "AgentCore",
+    "AgentCore Runtime",
+    "AgentCore Gateway",
+    "AgentCore Memory",
+    "AgentCore Identity",
+    "AgentCore Policy",
+    "AgentCore harness",
+    "AgentCore Evaluations"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Bedrock-AgentCore",
+   "icon_kind": "service",
+   "note": "[v] GA 2025-10-13; Policy GA 2026-03-03; Evaluations GA 2026-03-31; harness GA 2026-06-17; payments GA 2026-08-18; CLI 1.0 2026-10-28.",
+   "curated": true
+  },
+  {
+   "name": "AWS Agent Registry",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Agent Registry"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] GA 2026-08-31 (What's New: private governed catalogue for agents, tools, skills and MCP servers); fleet view added 2026-12-01. No icon in the package: plain labelled tile.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Nova",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Nova",
+    "Nova 2",
+    "Nova 2 Lite",
+    "Nova 2 Pro",
+    "Nova 2 Sonic",
+    "Nova 2.5 Sonic",
+    "Nova Act",
+    "Nova Forge"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Nova",
+   "icon_kind": "service",
+   "note": "[v] Nova 2 models announced 2025-12-02 (Lite available, Pro Preview); Nova Forge announced 2025-12-02; Nova Act GA 2025-12-02; Nova 2.5 Sonic 2026-10-05. Check the Bedrock model catalogue for current model status per Region.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Ergo",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Ergo"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] 'Amazon Ergo' open weight foundation model available on Bedrock 2026-12-01 (What's New). No icon of its own: plain labelled tile.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Q",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Amazon Q Developer",
+    "Amazon Q Business",
+    "AWS assistant"
+   ],
+   "old_names": [
+    "Amazon CodeWhisperer"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Q",
+   "icon_kind": "service",
+   "note": "[v] 'Amazon Q Developer in the AWS Management Console ... is now called the AWS assistant' 2026-11-05; Amazon Q Developer IDE plugins in sunset (end of support 2027-04-30; alternative Kiro); Amazon Q Business in maintenance (2026-06-30).",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "June 30, 2026",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Kiro",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Kiro IDE"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] The agentic IDE named as alternative to Amazon Q Developer IDE plugins (General Reference). No Kiro icon in the package: plain labelled tile.",
+   "curated": true
+  },
+  {
+   "name": "AWS Quick",
+   "category": "Business Applications",
+   "aliases": [
+    "Quick",
+    "Quick Suite",
+    "AWS Quick Max"
+   ],
+   "old_names": [
+    "Amazon Quick",
+    "Amazon Quick Suite"
+   ],
+   "label_aliases": [],
+   "icon": "Amazon-Quick",
+   "icon_kind": "service",
+   "note": "[v] 2026-11-09 What's New: 'Amazon Quick is now AWS Quick'. Icon file is still Amazon-Quick. 'Quick Suite' [u].",
+   "curated": true
+  },
+  {
+   "name": "AWS Context",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] GA 2026-12-01 (What's New): shared business context for agents. No icon in the package: plain labelled tile.",
+   "curated": true
+  },
+  {
+   "name": "AWS Greenlight",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Greenlight"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] Preview 2026-12-01 (What's New); automated reasoning service that keeps agents within bounds. No icon of its own: plain labelled tile.",
+   "curated": true
+  },
+  {
+   "name": "AWS Transform",
+   "category": "Migration Modernization",
+   "aliases": [
+    "Transform"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Transform",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Rekognition",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Rekognition"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Rekognition",
+   "icon_kind": "service",
+   "note": "[v] Streaming Events and Batch Image Content Moderation moved to maintenance 2026-03-31.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Textract",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Textract"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Textract",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Comprehend",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Comprehend"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Comprehend",
+   "icon_kind": "service",
+   "note": "[v] Topic Modeling, Event Detection and Prompt Safety Classification features moved to maintenance 2026-03-31.",
+   "curated": true
+  },
+  {
+   "name": "Amazon Transcribe",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Transcribe"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Transcribe",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Translate",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Translate"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Translate",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Polly",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Polly"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Polly",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Lex",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Lex"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Lex",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Kendra",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Kendra"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Kendra",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2026-06-30 (closed to new customers).",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "June 30, 2026",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Amazon Personalize",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Personalize"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Personalize",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon Forecast",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Forecast"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Forecast",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2024-07-29; alternative named by AWS: Amazon SageMaker Canvas.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "July 29, 2024",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Amazon Fraud Detector",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "Fraud Detector"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Fraud-Detector",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2025-10-07.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "October 7, 2025",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Amazon CodeGuru",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "CodeGuru",
+    "CodeGuru Reviewer"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-CodeGuru",
+   "icon_kind": "service",
+   "note": "[v] CodeGuru Reviewer maintenance since 2025-10-07.",
+   "curated": true
+  },
+  {
+   "name": "Amazon DevOps Guru",
+   "category": "Artificial Intelligence",
+   "aliases": [
+    "DevOps Guru"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-DevOps-Guru",
+   "icon_kind": "service",
+   "note": "[v] Sunset: end of support 2027-09-29.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "sunset",
+    "announced": "September 29, 2026",
+    "end_of_support": "September 29, 2027"
+   }
+  },
+  {
+   "name": "Amazon Connect",
+   "category": "Business Applications",
+   "aliases": [
+    "Connect",
+    "Amazon Connect Customer"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Connect",
+   "icon_kind": "service",
+   "note": "[v] Product listing now shows 'Amazon Connect Customer' and further Connect products (Health, Talent, Decisions).",
+   "curated": true
+  },
+  {
+   "name": "AWS End User Messaging",
+   "category": "Business Applications",
+   "aliases": [
+    "End User Messaging"
+   ],
+   "old_names": [
+    "AWS End User Messaging SMS"
+   ],
+   "label_aliases": [],
+   "icon": "AWS-End-User-Messaging",
+   "icon_kind": "service",
+   "note": "Takes over SMS, voice, push and OTP APIs from Pinpoint [v: Pinpoint docs].",
+   "curated": true
+  },
+  {
+   "name": "Amazon Pinpoint",
+   "category": "Business Applications",
+   "aliases": [
+    "Pinpoint"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Pinpoint",
+   "icon_kind": "service",
+   "note": "[v] End of support 2026-10-30 (General Reference shutdown table; Pinpoint docs banner). Do not draw it.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "October 30, 2026"
+   }
+  },
+  {
+   "name": "Amazon Simple Email Service (Amazon SES)",
+   "category": "Business Applications",
+   "aliases": [
+    "Amazon SES",
+    "SES"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Simple-Email-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon WorkSpaces",
+   "category": "End User Computing",
+   "aliases": [
+    "WorkSpaces",
+    "WorkSpaces Personal",
+    "WorkSpaces Applications"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-WorkSpaces",
+   "icon_kind": "service",
+   "note": "[v] WorkSpaces PCoIP and Pool in sunset (2027-06-30), Thin Client in sunset (2027-03-31), Secure Browser in maintenance (2026-09-29).",
+   "curated": true
+  },
+  {
+   "name": "Amazon WorkMail",
+   "category": "Business Applications",
+   "aliases": [
+    "WorkMail"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-WorkMail",
+   "icon_kind": "service",
+   "note": "[v] Sunset: end of support 2027-03-31.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "sunset",
+    "announced": "March 31, 2026",
+    "end_of_support": "March 31, 2027"
+   }
+  },
+  {
+   "name": "Amazon Chime",
+   "category": "Business Applications",
+   "aliases": [
+    "Chime"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Chime",
+   "icon_kind": "service",
+   "note": "[v] Amazon Chime shutdown 2026-02-20. Chime SDK is separate (SIP Media Application in maintenance).",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "February 20, 2026"
+   }
+  },
+  {
+   "name": "Amazon Location Service",
+   "category": "Front End Web Mobile",
+   "aliases": [
+    "Location Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Location-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Amplify",
+   "category": "Front End Web Mobile",
+   "aliases": [
+    "Amplify"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Amplify",
+   "icon_kind": "service",
+   "note": "[v] 2026-11-30 What's New: 'Reintroducing AWS Amplify' with hosting, PostgreSQL database, auth and Data API in one service; existing apps continue unchanged.",
+   "curated": true
+  },
+  {
+   "name": "AWS AppConfig",
+   "category": "Management Tools",
+   "aliases": [
+    "AppConfig"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-AppConfig",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS CodeBuild",
+   "category": "Developer Tools",
+   "aliases": [
+    "CodeBuild"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CodeBuild",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS CodePipeline",
+   "category": "Developer Tools",
+   "aliases": [
+    "CodePipeline"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CodePipeline",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS CodeDeploy",
+   "category": "Developer Tools",
+   "aliases": [
+    "CodeDeploy"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CodeDeploy",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS CodeCommit",
+   "category": "Developer Tools",
+   "aliases": [
+    "CodeCommit"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CodeCommit",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS CodeArtifact",
+   "category": "Developer Tools",
+   "aliases": [
+    "CodeArtifact"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CodeArtifact",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "Amazon CodeCatalyst",
+   "category": "Developer Tools",
+   "aliases": [
+    "CodeCatalyst"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-CodeCatalyst",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2025-11-07.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "November 7, 2025",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "AWS Cloud9",
+   "category": "Developer Tools",
+   "aliases": [
+    "Cloud9"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Cloud9",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2024-07-25.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "July 25, 2024",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "AWS CloudShell",
+   "category": "Developer Tools",
+   "aliases": [
+    "CloudShell"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-CloudShell",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Proton",
+   "category": "Management Tools",
+   "aliases": [
+    "Proton"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Proton",
+   "icon_kind": "service",
+   "note": "[v] Shutdown 2026-10-07 (General Reference).",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "October 7, 2026"
+   }
+  },
+  {
+   "name": "AWS Application Migration Service (AWS MGN)",
+   "category": "Migration Modernization",
+   "aliases": [
+    "MGN",
+    "Application Migration Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Application-Migration-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Application Discovery Service",
+   "category": "Migration Modernization",
+   "aliases": [
+    "Application Discovery Service"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Application-Discovery-Service",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2025-10-07.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "November 17, 2025"
+   }
+  },
+  {
+   "name": "AWS Migration Hub",
+   "category": "Migration & Modernization",
+   "aliases": [
+    "Migration Hub"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "",
+   "icon_kind": "",
+   "note": "[v] Maintenance since 2025-11-07. No icon in the package.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "November 7, 2025",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "AWS Mainframe Modernization",
+   "category": "Migration Modernization",
+   "aliases": [
+    "Mainframe Modernization"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Mainframe-Modernization",
+   "icon_kind": "service",
+   "note": "[v] Managed Runtime and Self-Managed experiences are in maintenance.",
+   "curated": true
+  },
+  {
+   "name": "AWS DataSync",
+   "category": "Migration Modernization",
+   "aliases": [
+    "DataSync"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-DataSync",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Transfer Family",
+   "category": "Migration Modernization",
+   "aliases": [
+    "Transfer Family"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Transfer-Family",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS IoT Core",
+   "category": "Internet of Things",
+   "aliases": [
+    "IoT Core"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-Core",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS IoT Greengrass",
+   "category": "Internet of Things",
+   "aliases": [
+    "Greengrass"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-Greengrass",
+   "icon_kind": "service",
+   "note": "[v] IoT Greengrass V1 shutdown 2026-10-07; V2 is current.",
+   "curated": true
+  },
+  {
+   "name": "AWS IoT SiteWise",
+   "category": "Internet of Things",
+   "aliases": [
+    "IoT SiteWise"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-SiteWise",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS IoT FleetWise",
+   "category": "Internet of Things",
+   "aliases": [
+    "FleetWise"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-FleetWise",
+   "icon_kind": "service",
+   "note": "[v] Maintenance since 2026-03-31.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "March 31, 2026",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "AWS IoT Events",
+   "category": "Internet of Things",
+   "aliases": [
+    "IoT Events"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-Events",
+   "icon_kind": "service",
+   "note": "[v] Shutdown 2026-05-20: do not draw it.",
+   "curated": true,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "May 20, 2026"
+   }
+  },
+  {
+   "name": "AWS Supply Chain",
+   "category": "Business Applications",
+   "aliases": [
+    "Supply Chain"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Supply-Chain",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Marketplace",
+   "category": "General Icons",
+   "aliases": [
+    "Marketplace"
+   ],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Marketplace",
+   "icon_kind": "service",
+   "note": "",
+   "curated": true
+  },
+  {
+   "name": "AWS Activate",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Activate",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS App Studio",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-App-Studio",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS AppFabric",
+   "category": "Business Applications",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-AppFabric",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Application Auto Scaling",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Application-Auto-Scaling",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Auto Scaling",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Auto-Scaling",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Backint Agent",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Backint-Agent",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Billing Conductor",
+   "category": "Cloud Financial Management",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Billing-Conductor",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Cloud Control API",
+   "category": "Developer Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Cloud-Control-API",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Command Line Interface",
+   "category": "Developer Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Command-Line-Interface",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Console Mobile Application",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Console-Mobile-Application",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Data Transfer Terminal",
+   "category": "Migration Modernization",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Data-Transfer-Terminal",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Deadline Cloud",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Deadline-Cloud",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Deep Learning AMIs",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Deep-Learning-AMIs",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Deep Learning Containers",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Deep-Learning-Containers",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS DeepRacer",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-DeepRacer",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Device Farm",
+   "category": "Front End Web Mobile",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Device-Farm",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental Appliances & Software",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-Appliances-&-Software",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental Conductor",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-Conductor",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental Delta",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-Delta",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental Inference",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-Inference",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental Link",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-Link",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental Live",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-Live",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental MediaConnect",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-MediaConnect",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental MediaConvert",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-MediaConvert",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental MediaLive",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-MediaLive",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental MediaPackage",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-MediaPackage",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental MediaStore",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-MediaStore",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "November 12, 2025"
+   }
+  },
+  {
+   "name": "AWS Elemental MediaTailor",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-MediaTailor",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Elemental Server",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Elemental-Server",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Express Workflows",
+   "category": "Application Integration",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Express-Workflows",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Glue DataBrew",
+   "category": "Analytics",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Glue-DataBrew",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Ground Station",
+   "category": "Satellite",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Ground-Station",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS HealthImaging",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-HealthImaging",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS HealthLake",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-HealthLake",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS HealthOmics",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-HealthOmics",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS HealthScribe",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-HealthScribe",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS IQ",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IQ",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "May 20, 2026"
+   }
+  },
+  {
+   "name": "AWS IoT Device Defender",
+   "category": "Internet of Things",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-Device-Defender",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS IoT Device Management",
+   "category": "Internet of Things",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-Device-Management",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS IoT ExpressLink",
+   "category": "Internet of Things",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-ExpressLink",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS IoT TwinMaker",
+   "category": "Internet of Things",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-IoT-TwinMaker",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Launch Wizard",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Launch-Wizard",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS License Manager",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-License-Manager",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Managed Services",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Managed-Services",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Management Console",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Management-Console",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Migration Evaluator",
+   "category": "Migration Modernization",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Migration-Evaluator",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Neuron",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Neuron",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Nitro Enclaves",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Nitro-Enclaves",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Outposts family",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Outposts-family",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Outposts servers",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Outposts-servers",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Panorama",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Panorama",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "May 20, 2026"
+   }
+  },
+  {
+   "name": "AWS Parallel Cluster",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Parallel-Cluster",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Partner Central",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Partner-Central",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Professional Services",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Professional-Services",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS RTB Fabric",
+   "category": "Networking Content Delivery",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-RTB-Fabric",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Serverless Application Repository",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Serverless-Application-Repository",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Service Management Connector",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Service-Management-Connector",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "sunset",
+    "announced": "March 31, 2026",
+    "end_of_support": "March 31, 2027"
+   }
+  },
+  {
+   "name": "AWS SimSpace Weaver",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-SimSpace-Weaver",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "March 31, 2026"
+   }
+  },
+  {
+   "name": "AWS Snowball Edge",
+   "category": "Storage",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Snowball-Edge",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "November 12, 2025"
+   }
+  },
+  {
+   "name": "AWS Support",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Support",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Sustainability",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Sustainability",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Telco Network Builder",
+   "category": "Management Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Telco-Network-Builder",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Thinkbox Deadline",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Thinkbox-Deadline",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Thinkbox Frost",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Thinkbox-Frost",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Thinkbox Krakatoa",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Thinkbox-Krakatoa",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Thinkbox Stoke",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Thinkbox-Stoke",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Thinkbox XMesh",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Thinkbox-XMesh",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Tools and SDKs",
+   "category": "Developer Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Tools-and-SDKs",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Training Certification",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Training-Certification",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS Wickr",
+   "category": "Business Applications",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-Wickr",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS rePost",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-rePost",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "AWS rePost Private",
+   "category": "Customer Enablement",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "AWS-rePost-Private",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "sunset",
+    "announced": "June 30, 2026",
+    "end_of_support": "June 30, 2027"
+   }
+  },
+  {
+   "name": "Amazon Augmented AI A2I",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Augmented-AI-A2I",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Braket",
+   "category": "Quantum Technologies",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Braket",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Chime SDK",
+   "category": "Business Applications",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Chime-SDK",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Cloud Directory",
+   "category": "Security Identity",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Cloud-Directory",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "October 7, 2025",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Amazon CloudSearch",
+   "category": "Analytics",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-CloudSearch",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "July 25, 2024",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Amazon CodeWhisperer",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-CodeWhisperer",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Comprehend Medical",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Comprehend-Medical",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Corretto",
+   "category": "Developer Tools",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Corretto",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon DCV",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-DCV",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon EC2 Image Builder",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-EC2-Image-Builder",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon ECS Anywhere",
+   "category": "Containers",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-ECS-Anywhere",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon EKS Anywhere",
+   "category": "Containers",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-EKS-Anywhere",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon EKS Distro",
+   "category": "Containers",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-EKS-Distro",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Elastic Inference",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Elastic-Inference",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon FSx for OpenZFS",
+   "category": "Storage",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-FSx-for-OpenZFS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon FSx for WFS",
+   "category": "Storage",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-FSx-for-WFS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon File Cache",
+   "category": "Storage",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-File-Cache",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon FinSpace",
+   "category": "Analytics",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-FinSpace",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "October 7, 2026"
+   }
+  },
+  {
+   "name": "Amazon GameLift Servers",
+   "category": "Games",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-GameLift-Servers",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon GameLift Streams",
+   "category": "Games",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-GameLift-Streams",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Interactive Video Service",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Interactive-Video-Service",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Kinesis",
+   "category": "Analytics",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Kinesis",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Kinesis Video Streams",
+   "category": "Media Services",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Kinesis-Video-Streams",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Lightsail for Research",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Lightsail-for-Research",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon Lookout for Equipment",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Lookout-for-Equipment",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "October 7, 2026"
+   }
+  },
+  {
+   "name": "Amazon Lookout for Vision",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Lookout-for-Vision",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "October 31, 2025"
+   }
+  },
+  {
+   "name": "Amazon Managed Blockchain",
+   "category": "Blockchain",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Managed-Blockchain",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "sunset",
+    "announced": "September 29, 2026",
+    "end_of_support": "September 29, 2027"
+   }
+  },
+  {
+   "name": "Amazon Monitron",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Monitron",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "maintenance",
+    "announced": "October 31, 2024",
+    "end_of_support": ""
+   }
+  },
+  {
+   "name": "Amazon Pinpoint APIs",
+   "category": "Business Applications",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-Pinpoint-APIs",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon S3 on Outposts",
+   "category": "Storage",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-S3-on-Outposts",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon SageMaker Ground Truth",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-SageMaker-Ground-Truth",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon SageMaker Studio Lab",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-SageMaker-Studio-Lab",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Amazon WorkDocs",
+   "category": "Business Applications",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-WorkDocs",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false,
+   "lifecycle": {
+    "stage": "shutdown",
+    "announced": "",
+    "end_of_support": "April 25, 2025"
+   }
+  },
+  {
+   "name": "Amazon WorkDocs SDK",
+   "category": "Business Applications",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Amazon-WorkDocs-SDK",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Apache MXNet on AWS",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Apache-MXNet-on-AWS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Bottlerocket",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Bottlerocket",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Elastic Fabric Adapter",
+   "category": "Compute",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Elastic-Fabric-Adapter",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "FreeRTOS",
+   "category": "Internet of Things",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "FreeRTOS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Open 3D Engine",
+   "category": "Games",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Open-3D-Engine",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Oracle Database at AWS",
+   "category": "Databases",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Oracle-Database-at-AWS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "PyTorch on AWS",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "PyTorch-on-AWS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "Reserved Instance Reporting",
+   "category": "Cloud Financial Management",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "Reserved-Instance-Reporting",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  },
+  {
+   "name": "TensorFlow on AWS",
+   "category": "Artificial Intelligence",
+   "aliases": [],
+   "old_names": [],
+   "label_aliases": [],
+   "icon": "TensorFlow-on-AWS",
+   "icon_kind": "service",
+   "note": "",
+   "curated": false
+  }
+ ]
+}

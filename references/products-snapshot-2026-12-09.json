@@ -1,0 +1,2002 @@
+{
+ "source": "https://aws.amazon.com/products/ (directory data behind the page, products-cards-interactive-aws-products-ams, tag 'service')",
+ "read_on": "2026-12-09",
+ "count": 244,
+ "note": "Snapshot of the 244 listings the products page showed on the read date. The page lags renames (it still listed AWS DevOps Agent, AWS FinOps Agent and AWS Security Agent after the 1-2 Dec 2026 renames). Use for name checks only.",
+ "products": [
+  {
+   "title": "AWS Amplify",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Build, deploy, host, and manage scalable web and mobile apps",
+   "url": "https://aws.amazon.com/amplify/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS App Mesh",
+   "categories": [
+    "Networking"
+   ],
+   "description": "Monitor and control microservices",
+   "url": "https://aws.amazon.com/app-mesh/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS App Runner",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Production web applications at scale made easy for developers",
+   "url": "https://aws.amazon.com/apprunner/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS App Studio",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "The fastest and easiest way to build enterprise-grade applications",
+   "url": "https://aws.amazon.com/appstudio/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS App2Container",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Containerize and migrate existing applications",
+   "url": "https://aws.amazon.com/app2container/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS AppFabric",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "Quickly connect SaaS applications to work better together for enhanced security observability and increase employee productivity",
+   "url": "https://aws.amazon.com/appfabric/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS AppSync",
+   "categories": [
+    "Application Integration",
+    "Developer Tools"
+   ],
+   "description": "Accelerate app development with fully-managed, scalable GraphQL APIs",
+   "url": "https://aws.amazon.com/appsync/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Application Discovery Service",
+   "categories": [
+    "Migration"
+   ],
+   "description": "Discover on-premises applications to streamline migration",
+   "url": "https://aws.amazon.com/application-discovery/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Application Migration Service (MGN)",
+   "categories": [],
+   "description": "Automate application migration and modernization",
+   "url": "https://aws.amazon.com/application-migration-service/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Artifact",
+   "categories": [
+    "Security",
+    "Security & Identity"
+   ],
+   "description": "On-demand access to AWS\u2019 compliance reports",
+   "url": "https://aws.amazon.com/artifact/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Audit Manager",
+   "categories": [
+    "Security & Identity",
+    "Security"
+   ],
+   "description": "Continuously audit your AWS usage to simplify how you assess risk and compliance",
+   "url": "https://aws.amazon.com/audit-manager/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Auto Scaling",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Scale multiple resources to meet demand",
+   "url": "https://aws.amazon.com/autoscaling/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Backup",
+   "categories": [
+    "Storage"
+   ],
+   "description": "Centralized backup across AWS services",
+   "url": "https://aws.amazon.com/backup/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Batch",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Run batch jobs at any scale",
+   "url": "https://aws.amazon.com/batch/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Budgets",
+   "categories": [
+    "Cloud Financial Management"
+   ],
+   "description": "Set custom cost and usage budgets",
+   "url": "https://aws.amazon.com/aws-cost-management/aws-budgets/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Certificate Manager",
+   "categories": [
+    "Security"
+   ],
+   "description": "Manager Provision, manage, and deploy SSL/TLS certificates",
+   "url": "https://aws.amazon.com/certificate-manager/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Clean Rooms",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Match, analyze, and collaborate on datasets\u2013without sharing or revealing underlying data",
+   "url": "https://aws.amazon.com/clean-rooms/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Cloud Development Kit (CDK)",
+   "categories": [],
+   "description": "Model cloud infrastructure using code",
+   "url": "https://aws.amazon.com/cdk/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Cloud Map",
+   "categories": [],
+   "description": "Service discovery for cloud resources",
+   "url": "https://aws.amazon.com/cloud-map/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Cloud WAN",
+   "categories": [],
+   "description": "Easily build, manage, and monitor global wide area networks",
+   "url": "https://aws.amazon.com/cloud-wan/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Cloud9",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Write, run, and debug code on a cloud IDE",
+   "url": "https://aws.amazon.com/cloud9/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CloudFormation",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Create and manage resources with templates",
+   "url": "https://aws.amazon.com/cloudformation/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CloudHSM",
+   "categories": [
+    "Storage"
+   ],
+   "description": "Hardware-based key storage for regulatory compliance",
+   "url": "https://aws.amazon.com/cloudhsm/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CloudTrail",
+   "categories": [],
+   "description": "Track user activity and API usage",
+   "url": "https://aws.amazon.com/cloudtrail/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CodeArtifact",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Secure, scalable, and cost-effective artifact management for software development",
+   "url": "https://aws.amazon.com/codeartifact/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CodeBuild",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Build and test code",
+   "url": "https://aws.amazon.com/codebuild/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CodeCommit",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Store code in private Git repositories",
+   "url": "https://aws.amazon.com/codecommit/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CodeDeploy",
+   "categories": [],
+   "description": "Automate code deployments",
+   "url": "https://aws.amazon.com/codedeploy/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS CodePipeline",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Release software using continuous delivery",
+   "url": "https://aws.amazon.com/codepipeline/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Command Line Interface (CLI)",
+   "categories": [],
+   "description": "Line Interface Unified tool to manage AWS services",
+   "url": "https://aws.amazon.com/cli/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Compute Optimizer",
+   "categories": [],
+   "description": "Identify optimal AWS Compute resources",
+   "url": "https://aws.amazon.com/compute-optimizer/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Config",
+   "categories": [],
+   "description": "Track resources inventory and changes",
+   "url": "https://aws.amazon.com/config/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Continuum",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Autonomous security service that discovers, prioritizes, validates, and remediates security risks at machine speed, within the guardrails you define",
+   "url": "https://aws.amazon.com/continuum/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Control Tower",
+   "categories": [],
+   "description": "Set up and govern a secure, compliant multi-account environment",
+   "url": "https://aws.amazon.com/controltower/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Copilot",
+   "categories": [],
+   "description": "AWS Copilot is the easiest way to launch and manage your containerized application on AWS",
+   "url": "https://aws.amazon.com/containers/copilot/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Cost Explorer",
+   "categories": [],
+   "description": "Analyze your AWS cost and usage",
+   "url": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Cost and Usage Report",
+   "categories": [],
+   "description": "Access comprehensive cost and usage information",
+   "url": "https://aws.amazon.com/aws-cost-management/aws-cost-and-usage-reporting/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Data Exchange",
+   "categories": [],
+   "description": "Find, subscribe to, and use third-party data in the cloud",
+   "url": "https://aws.amazon.com/data-exchange/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Data Pipeline",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Orchestration service for periodic, data-driven workflows",
+   "url": "https://aws.amazon.com/datapipeline/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS DataSync",
+   "categories": [
+    "Migration"
+   ],
+   "description": "Simple, fast, online data transfer",
+   "url": "https://aws.amazon.com/datasync/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Database Migration Service (DMS)",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Migrate databases with minimal downtime",
+   "url": "https://aws.amazon.com/dms/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Deadline Cloud",
+   "categories": [
+    "Media Services"
+   ],
+   "description": "Cloud Render Management",
+   "url": "https://aws.amazon.com/deadline-cloud/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Deep Learning AMIs",
+   "categories": [],
+   "description": "Deep learning on Amazon EC2",
+   "url": "https://aws.amazon.com/machine-learning/amis/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Deep Learning Containers",
+   "categories": [],
+   "description": "Docker images for deep learning",
+   "url": "https://aws.amazon.com/machine-learning/containers/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS DeepComposer",
+   "categories": [],
+   "description": "ML enabled musical keyboard",
+   "url": "https://aws.amazon.com/deepcomposer/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS DeepRacer",
+   "categories": [],
+   "description": "Autonomous 1/18th scale race car, driven by ML",
+   "url": "https://aws.amazon.com/deepracer/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS DevOps Agent",
+   "categories": [
+    "Cloud Operations",
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "AI agent for code change review, incident resolution, and operational optimization across AWS, multicloud, and on-premises environments",
+   "url": "https://aws.amazon.com/devops-agent/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Device Farm",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Test Android, iOS, and web apps on real devices in the AWS cloud",
+   "url": "https://aws.amazon.com/device-farm/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Direct Connect",
+   "categories": [
+    "Networking"
+   ],
+   "description": "Dedicated network connection to AWS",
+   "url": "https://aws.amazon.com/directconnect/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Directory Service",
+   "categories": [],
+   "description": "Host and manage active directory",
+   "url": "https://aws.amazon.com/directoryservice/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Distro for OpenTelemetry",
+   "categories": [],
+   "description": "Secure, production-ready open source distribution with predictable performance",
+   "url": "https://aws.amazon.com/otel/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elastic Beanstalk",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Run and manage web apps",
+   "url": "https://aws.amazon.com/elasticbeanstalk/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elastic Disaster Recovery (DRS)",
+   "categories": [],
+   "description": "Scalable, cost-effective application recovery to AWS",
+   "url": "https://aws.amazon.com/disaster-recovery/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elemental Appliances & Software",
+   "categories": [],
+   "description": "On-premises media solutions",
+   "url": "https://aws.amazon.com/elemental-appliances-software/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elemental MediaConnect",
+   "categories": [],
+   "description": "Reliable and secure live video transport",
+   "url": "https://aws.amazon.com/mediaconnect/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elemental MediaConvert",
+   "categories": [
+    "Media Services"
+   ],
+   "description": "Convert file-based video content",
+   "url": "https://aws.amazon.com/mediaconvert/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elemental MediaLive",
+   "categories": [
+    "Media Services"
+   ],
+   "description": "Convert live video content",
+   "url": "https://aws.amazon.com/medialive/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elemental MediaPackage",
+   "categories": [
+    "Media Services"
+   ],
+   "description": "Video origination and packaging",
+   "url": "https://aws.amazon.com/mediapackage/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elemental MediaStore",
+   "categories": [],
+   "description": "Media storage and simple http origin",
+   "url": "https://aws.amazon.com/mediastore/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Elemental MediaTailor",
+   "categories": [
+    "Media Services"
+   ],
+   "description": "Video personalization and monetization",
+   "url": "https://aws.amazon.com/mediatailor/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS End User Messaging",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "Dependable, cost-effective messaging without compromising safety, security, or results",
+   "url": "https://aws.amazon.com/end-user-messaging/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Fargate",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Serverless compute for containers",
+   "url": "https://aws.amazon.com/fargate/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Fault Injection Service",
+   "categories": [],
+   "description": "Improve resiliency and performance with controlled experiments",
+   "url": "https://aws.amazon.com/fis/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS FinOps Agent",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "AI agent for cost monitoring, cost optimization, and cost anomaly detection",
+   "url": "https://aws.amazon.com/finops-agent/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Firewall Manager",
+   "categories": [],
+   "description": "Central management of firewall rules",
+   "url": "https://aws.amazon.com/firewall-manager/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "AWS Global Accelerator",
+   "categories": [
+    "Networking"
+   ],
+   "description": "Improve global application availability and performance",
+   "url": "https://aws.amazon.com/global-accelerator/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Glue",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Simple, scalable, and serverless data integration",
+   "url": "https://aws.amazon.com/glue/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "AWS Graviton",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "A family of processors designed to deliver the best price performance for agentic AI CPU workloads running in Amazon EC2",
+   "url": "https://aws.amazon.com/pm/ec2-graviton/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Greenlight",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "An automated reasoning service that keeps agents within bounds and on task, so you can trust them with complex work",
+   "url": "https://aws.amazon.com/greenlight",
+   "page_updated": "2026-12-01"
+  },
+  {
+   "title": "AWS Ground Station",
+   "categories": [],
+   "description": "Fully managed ground station as a service",
+   "url": "https://aws.amazon.com/ground-station/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Health",
+   "categories": [],
+   "description": "Data source for events and changes affecting your AWS cloud resources",
+   "url": "https://aws.amazon.com/premiumsupport/technology/aws-health/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS HealthOmics",
+   "categories": [],
+   "description": "Transform omics data into insights",
+   "url": "https://aws.amazon.com/omics/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS IAM Identity Center",
+   "categories": [],
+   "description": "Manage single sign-on access to AWS accounts and apps",
+   "url": "https://aws.amazon.com/iam/identity-center/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Identity and Access Management",
+   "categories": [],
+   "description": "Securely manage access to services and resources",
+   "url": "https://aws.amazon.com/iam/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Inferentia",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "AI chip for high performance at the lowest cost in Amazon EC2 for deep learning and generative AI inference applications",
+   "url": "https://aws.amazon.com/machine-learning/inferentia/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Infrastructure Composer ",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Visually design and build serverless applications quickly",
+   "url": "https://aws.amazon.com/infrastructure-composer/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS IoT Button",
+   "categories": [],
+   "description": "Cloud programmable dash button",
+   "url": "https://aws.amazon.com/iotbutton/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS IoT Core",
+   "categories": [],
+   "description": "Connect devices to the cloud",
+   "url": "https://aws.amazon.com/iot-core/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS IoT Device Defender",
+   "categories": [],
+   "description": "Security management for IoT devices",
+   "url": "https://aws.amazon.com/iot-device-defender/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "AWS IoT Device Management",
+   "categories": [],
+   "description": "Onboard, organize, and remotely manage IoT devices",
+   "url": "https://aws.amazon.com/iot-device-management/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS IoT FleetWise",
+   "categories": [],
+   "description": "Easily collect, transform, and transfer vehicle data to the cloud in near-real time",
+   "url": "https://aws.amazon.com/iot-fleetwise/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS IoT Greengrass",
+   "categories": [],
+   "description": "Local compute, messaging, and sync for devices",
+   "url": "https://aws.amazon.com/greengrass/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "AWS IoT SiteWise",
+   "categories": [],
+   "description": "IoT data collector and interpreter",
+   "url": "https://aws.amazon.com/iot-sitewise/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS IoT TwinMaker",
+   "categories": [],
+   "description": "Optimize operations by easily creating digital twins of real-world systems",
+   "url": "https://aws.amazon.com/iot-twinmaker/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Key Management Service (KMS)",
+   "categories": [],
+   "description": "Managed creation and control of encryption keys",
+   "url": "https://aws.amazon.com/kms/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Lake Formation",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Build a secure data lake in days",
+   "url": "https://aws.amazon.com/lake-formation/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Lambda",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Run code without thinking about servers",
+   "url": "https://aws.amazon.com/lambda/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "AWS Launch Wizard",
+   "categories": [],
+   "description": "Easily size, configure, and deploy third party applications on AWS",
+   "url": "https://aws.amazon.com/launchwizard/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS License Manager",
+   "categories": [],
+   "description": "Track, manage, and control licenses",
+   "url": "https://aws.amazon.com/license-manager/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Local Zones",
+   "categories": [],
+   "description": "Run latency sensitive applications closer to end users",
+   "url": "https://aws.amazon.com/about-aws/global-infrastructure/localzones/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Mainframe Modernization",
+   "categories": [
+    "Migration"
+   ],
+   "description": "Migrate, modernize, operate, and run mainframe workloads",
+   "url": "https://aws.amazon.com/mainframe-modernization/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Managed Services",
+   "categories": [],
+   "description": "Infrastructure operations management for AWS",
+   "url": "https://aws.amazon.com/managed-services/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Management Console",
+   "categories": [],
+   "description": "Web-based user interface",
+   "url": "https://aws.amazon.com/console/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Management Console Mobile Application",
+   "categories": [],
+   "description": "Access resources on the go",
+   "url": "https://aws.amazon.com/console/mobile/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Migration Hub",
+   "categories": [
+    "Migration"
+   ],
+   "description": "Track migrations from a single place",
+   "url": "https://aws.amazon.com/migration-hub/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "AWS Network Firewall",
+   "categories": [],
+   "description": "Deploy network security across your Amazon VPCs with just a few clicks",
+   "url": "https://aws.amazon.com/network-firewall/",
+   "page_updated": "2025-05-23"
+  },
+  {
+   "title": "AWS Organizations",
+   "categories": [],
+   "description": "Central governance and management across AWS accounts",
+   "url": "https://aws.amazon.com/organizations/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Outposts",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Run AWS infrastructure on-premises",
+   "url": "https://aws.amazon.com/outposts/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Personal Health Dashboard",
+   "categories": [],
+   "description": "Personalized view of AWS service health",
+   "url": "https://aws.amazon.com/premiumsupport/technology/personal-health-dashboard/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS PrivateLink",
+   "categories": [],
+   "description": "Securely access services hosted on AWS",
+   "url": "https://aws.amazon.com/privatelink/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Proton",
+   "categories": [],
+   "description": "Automate management for container and serverless deployments",
+   "url": "https://aws.amazon.com/proton/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Quick",
+   "categories": [
+    "Artificial Intelligence (AI)",
+    "Business Applications"
+   ],
+   "description": "AI-powered workspace for work with research, business insights, automation, and no-code app building",
+   "url": "https://aws.amazon.com/quick/",
+   "page_updated": "2026-11-24"
+  },
+  {
+   "title": "AWS RTB Fabric",
+   "categories": [
+    "Networking"
+   ],
+   "description": "Run real-time bidding workloads with your AdTech partners on a dedicated network in the cloud",
+   "url": "https://aws.amazon.com/rtb-fabric/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Resilience Hub",
+   "categories": [],
+   "description": "Prepare and protect your applications from disruptions",
+   "url": "https://aws.amazon.com/resilience-hub/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Resource Access Manager",
+   "categories": [],
+   "description": "Simple, secure service to share AWS resources",
+   "url": "https://aws.amazon.com/ram/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Secrets Manager",
+   "categories": [],
+   "description": "Rotate, manage, and retrieve secrets",
+   "url": "https://aws.amazon.com/secrets-manager/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Security Agent",
+   "categories": [
+    "Security",
+    "Security & Identity"
+   ],
+   "description": "Proactively secure your applications throughout the development lifecycle with a frontier agent",
+   "url": "https://aws.amazon.com/security-agent/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Security Hub",
+   "categories": [],
+   "description": "Unified security and compliance center",
+   "url": "https://aws.amazon.com/security-hub/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Serverless Application Repository",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Discover, deploy, and publish serverless applications",
+   "url": "https://aws.amazon.com/serverless/serverlessrepo/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "AWS Service Catalog",
+   "categories": [],
+   "description": "Create and use standardized products",
+   "url": "https://aws.amazon.com/servicecatalog/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "AWS Service Management Connector",
+   "categories": [],
+   "description": "Provision, manage and operate AWS resources within Service Management Tools",
+   "url": "https://aws.amazon.com/service-management-connector/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Shield",
+   "categories": [],
+   "description": "DDoS protection",
+   "url": "https://aws.amazon.com/shield/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "AWS Snow Family",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Physical devices to aggregate and process data in edge locations, then transer to AWS",
+   "url": "https://aws.amazon.com/snow/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "AWS Step Functions",
+   "categories": [
+    "Application Integration"
+   ],
+   "description": "Coordination for distributed applications",
+   "url": "https://aws.amazon.com/step-functions/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "AWS Storage Gateway",
+   "categories": [
+    "Storage"
+   ],
+   "description": "Hybrid storage integration",
+   "url": "https://aws.amazon.com/storagegateway/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Supply Chain",
+   "categories": [],
+   "description": "Mitigate risks and lower costs with an ML-powered supply chain application",
+   "url": "https://aws.amazon.com/aws-supply-chain/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Systems Manager",
+   "categories": [],
+   "description": "Gain operational insights and take action",
+   "url": "https://aws.amazon.com/systems-manager/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Tools and SDKs",
+   "categories": [],
+   "description": "Tools and SDKs for AWS",
+   "url": "https://aws.amazon.com/getting-started/tools-sdks/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Trainium",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "AI chip designed to deliver high performance at lower cost for modern deep learning AI training and inference workloads",
+   "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Transfer Family",
+   "categories": [
+    "Migration"
+   ],
+   "description": "Fully managed SFTP, FTPS, and FTP service",
+   "url": "https://aws.amazon.com/aws-transfer-family/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "AWS Transform",
+   "categories": [
+    "Migration",
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "The first agentic AI service to accelerate the transformation of Windows, mainframe, VMware, and more",
+   "url": "https://aws.amazon.com/transform/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "AWS Transit Gateway",
+   "categories": [],
+   "description": "Easily scale VPC and account connections",
+   "url": "https://aws.amazon.com/transit-gateway/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Trusted Advisor",
+   "categories": [],
+   "description": "Optimize performance and security",
+   "url": "https://aws.amazon.com/premiumsupport/technology/trusted-advisor/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS User Notifications",
+   "categories": [],
+   "description": "Configure and view notifications from AWS services",
+   "url": "https://aws.amazon.com/notifications/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS VPN",
+   "categories": [],
+   "description": "Securely access your network resources",
+   "url": "https://aws.amazon.com/vpn/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "AWS Verified Access ",
+   "categories": [],
+   "description": "Provide secure access to corporate applications without a VPN",
+   "url": "https://aws.amazon.com/verified-access/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "AWS WAF",
+   "categories": [],
+   "description": "Filter malicious web traffic",
+   "url": "https://aws.amazon.com/waf/",
+   "page_updated": "2025-10-08"
+  },
+  {
+   "title": "AWS Wavelength",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Deliver ultra-low latency applications for 5G devices",
+   "url": "https://aws.amazon.com/wavelength/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "AWS Well-Architected Tool",
+   "categories": [],
+   "description": "Review and improve your workloads",
+   "url": "https://aws.amazon.com/well-architected-tool/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "AWS Wickr",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "Protect enterprise communications with end-to-end encryption",
+   "url": "https://aws.amazon.com/wickr/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "AWS X-Ray",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Analyze and debug your applications",
+   "url": "https://aws.amazon.com/xray/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon API Gateway",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Build, deploy, and manage APIs",
+   "url": "https://aws.amazon.com/api-gateway/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon AppFlow",
+   "categories": [
+    "Application Integration"
+   ],
+   "description": "No-code integration for SaaS apps & AWS services",
+   "url": "https://aws.amazon.com/appflow/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Athena",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Query data in S3 using SQL",
+   "url": "https://aws.amazon.com/athena/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Augmented AI",
+   "categories": [],
+   "description": "Easily implement human review of ML predictions",
+   "url": "https://aws.amazon.com/augmented-ai/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Aurora",
+   "categories": [
+    "Databases"
+   ],
+   "description": "High performance managed relational database",
+   "url": "https://aws.amazon.com/rds/aurora/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Bedrock",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "The trusted platform to run inference and build agents at scale",
+   "url": "https://aws.amazon.com/bedrock/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Bedrock AgentCore",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "The platform to build, connect, and optimize production agents, with any frameworks and models",
+   "url": "https://aws.amazon.com/bedrock/agentcore/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Braket",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Accelerate quantum computing research",
+   "url": "https://aws.amazon.com/braket/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Chime",
+   "categories": [],
+   "description": "Frustration-free meetings, video calls, and chat",
+   "url": "https://aws.amazon.com/chime/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon CloudFront",
+   "categories": [
+    "Networking"
+   ],
+   "description": "Global content delivery network",
+   "url": "https://aws.amazon.com/cloudfront/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon CloudSearch",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Managed search service",
+   "url": "https://aws.amazon.com/cloudsearch/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon CloudWatch",
+   "categories": [],
+   "description": "Monitor resources and applications",
+   "url": "https://aws.amazon.com/cloudwatch/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon CodeCatalyst",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Unified software development service for faster development and delivery on AWS",
+   "url": "https://aws.amazon.com/codecatalyst/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "Amazon CodeGuru",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Find your most expensive lines of code",
+   "url": "https://aws.amazon.com/codeguru/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Cognito",
+   "categories": [],
+   "description": "Identity management for your apps",
+   "url": "https://aws.amazon.com/cognito/",
+   "page_updated": "2025-05-23"
+  },
+  {
+   "title": "Amazon Comprehend",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Derive and understand valuable insights from text within documents",
+   "url": "https://aws.amazon.com/comprehend/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Connect",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Purpose-built AI solutions designed to deliver business outcomes for customer experience, supply chain operations, high volume hiring, and healthcare",
+   "url": "https://aws.amazon.com/products/connect/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Connect Customer",
+   "categories": [
+    "Business Applications",
+    "Contact Center"
+   ],
+   "description": "AI-powered customer experience platform that helps enterprises deliver exceptional service across every touchpoint.",
+   "url": "https://aws.amazon.com/products/connect/customer/",
+   "page_updated": "2026-07-07"
+  },
+  {
+   "title": "Amazon Connect Decisions",
+   "categories": [
+    "Business Applications",
+    "Storage",
+    "Supply Chain"
+   ],
+   "description": "Move your supply chain team from firefighting to strategy. AI monitors signals, surfaces risks, and acts before disruptions cascade.",
+   "url": "https://aws.amazon.com/products/connect/decisions/",
+   "page_updated": "2026-07-07"
+  },
+  {
+   "title": "Amazon Connect Health",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "Streamline scheduling, documentation, and medical coding with AI teammates purpose-built for healthcare workflows.",
+   "url": "https://aws.amazon.com/products/connect/health/",
+   "page_updated": "2026-07-07"
+  },
+  {
+   "title": "Amazon Connect Talent",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "Accelerate quality hiring from weeks to hours. AI teammates conduct assessments and interviews around the clock, at scale.",
+   "url": "https://aws.amazon.com/products/connect/talent/",
+   "page_updated": "2026-07-07"
+  },
+  {
+   "title": "Amazon Corretto",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Production-ready distribution of OpenJDK",
+   "url": "https://aws.amazon.com/corretto/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "Amazon Dash Cart",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "Empower consumers to shop with efficiency and ease",
+   "url": "https://aws.amazon.com/dash-cart/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "Amazon DataZone",
+   "categories": [
+    "Databases",
+    "Analytics"
+   ],
+   "description": "Unlock data across organizational boundaries with built-in governance",
+   "url": "https://aws.amazon.com/datazone/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Detective",
+   "categories": [],
+   "description": "Investigate potential security issues",
+   "url": "https://aws.amazon.com/detective/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "Amazon DocumentDB (with MongoDB compatability)",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Fully managed document database",
+   "url": "https://aws.amazon.com/documentdb/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon DynamoDB",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Managed NoSQL database",
+   "url": "https://aws.amazon.com/dynamodb/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon EC2",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Virtual servers in the cloud",
+   "url": "https://aws.amazon.com/ec2/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon EC2 Auto Scaling",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Scale compute capacity to meet demand",
+   "url": "https://aws.amazon.com/ec2/autoscaling/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon EC2 Spot Instances",
+   "categories": [],
+   "description": "Run workloads for up to 90% off",
+   "url": "https://aws.amazon.com/ec2/spot/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon EMR",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Hosted Hadoop framework",
+   "url": "https://aws.amazon.com/emr/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon ElastiCache",
+   "categories": [
+    "Databases"
+   ],
+   "description": "In-memory caching service",
+   "url": "https://aws.amazon.com/elasticache/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Elastic Block Store (EBS)",
+   "categories": [
+    "Storage"
+   ],
+   "description": "EC2 block storage volumes",
+   "url": "https://aws.amazon.com/ebs/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Elastic Container Registry (ECR)",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Easily store, manage, and deploy container images",
+   "url": "https://aws.amazon.com/ecr/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Elastic Container Service (ECS)",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Highly secure, reliable, and scalable way to run containers",
+   "url": "https://aws.amazon.com/ecs/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Elastic File System (EFS)",
+   "categories": [
+    "Storage"
+   ],
+   "description": "Fully managed file system for EC2",
+   "url": "https://aws.amazon.com/efs/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Elastic Kubernetes Service (EKS)",
+   "categories": [
+    "Compute"
+   ],
+   "description": "The most trusted way to run Kubernetes",
+   "url": "https://aws.amazon.com/eks/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Elastic Transcoder",
+   "categories": [],
+   "description": "Easy-to-use scalable media transcoding",
+   "url": "https://aws.amazon.com/elastictranscoder/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Ergo",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "A fast, cost-effective frontier open weight model for software engineering and agentic workflows",
+   "url": "https://aws.amazon.com/ergo",
+   "page_updated": "2026-12-03"
+  },
+  {
+   "title": "Amazon EventBridge",
+   "categories": [
+    "Application Integration"
+   ],
+   "description": "Serverless event bus for SaaS apps & AWS services",
+   "url": "https://aws.amazon.com/eventbridge/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon FSx",
+   "categories": [],
+   "description": "Launch, run, and scale feature-rich and highly-performant file systems with just a few clicks",
+   "url": "https://aws.amazon.com/fsx/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon FinSpace",
+   "categories": [],
+   "description": "Store, catalog, prepare, and analyze financial industry data in minutes",
+   "url": "https://aws.amazon.com/finspace/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Forecast",
+   "categories": [],
+   "description": "Increase forecast accuracy using machine learning",
+   "url": "https://aws.amazon.com/forecast/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Fraud Detector",
+   "categories": [],
+   "description": "Detect more online fraud faster",
+   "url": "https://aws.amazon.com/fraud-detector/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon GameLift Servers",
+   "categories": [
+    "Games"
+   ],
+   "description": "Simple, fast, cost-effective dedicated game server hosting",
+   "url": "https://aws.amazon.com/gamelift/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon GuardDuty",
+   "categories": [],
+   "description": "Managed threat detection service",
+   "url": "https://aws.amazon.com/guardduty/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "Amazon HealthLake",
+   "categories": [],
+   "description": "Securely store, transform, query, and analyze health data in minutes",
+   "url": "https://aws.amazon.com/healthlake/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Inspector",
+   "categories": [],
+   "description": "Automated and continual vulnerability management for Amazon EC2 and Amazon ECR",
+   "url": "https://aws.amazon.com/inspector/",
+   "page_updated": "2025-05-23"
+  },
+  {
+   "title": "Amazon Interactive Video Service",
+   "categories": [
+    "Media Services"
+   ],
+   "description": "Build engaging live stream experiences",
+   "url": "https://aws.amazon.com/ivs/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Kendra",
+   "categories": [],
+   "description": "Reinvent enterprise search with ML",
+   "url": "https://aws.amazon.com/kendra/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Keyspaces (for Apache Cassandra)",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Managed Cassandra-compatible database",
+   "url": "https://aws.amazon.com/keyspaces/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Kinesis",
+   "categories": [],
+   "description": "Analyze real-time video and data streams",
+   "url": "https://aws.amazon.com/kinesis/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Kinesis Video Streams",
+   "categories": [
+    "Media Services"
+   ],
+   "description": "Process and analyze video streams",
+   "url": "https://aws.amazon.com/kinesis/video-streams/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Lex",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Build conversational interfaces into any application using voice and text",
+   "url": "https://aws.amazon.com/pm/lex/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Lightsail",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Launch and manage virtual private servers",
+   "url": "https://aws.amazon.com/lightsail/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Location Service",
+   "categories": [
+    "Developer Tools"
+   ],
+   "description": "Securely and easily add location data to applications",
+   "url": "https://aws.amazon.com/location/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Lookout for Equipment",
+   "categories": [],
+   "description": "Detect abnormal equipment behavior by analyzing sensor data",
+   "url": "https://aws.amazon.com/lookout-for-equipment/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Lookout for Metrics",
+   "categories": [],
+   "description": "Automatically detect anomalies in metrics and identify their root cause",
+   "url": "https://aws.amazon.com/lookout-for-metrics/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Lookout for Vision",
+   "categories": [],
+   "description": "Spot product defects using computer vision to automate quality inspection",
+   "url": "https://aws.amazon.com/lookout-for-vision/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon MQ",
+   "categories": [
+    "Application Integration"
+   ],
+   "description": "Managed message broker service",
+   "url": "https://aws.amazon.com/amazon-mq/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Macie",
+   "categories": [],
+   "description": "Discover and protect your sensitive data at scale",
+   "url": "https://aws.amazon.com/macie/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "Amazon Managed Blockchain",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Create and manage scalable blockchain networks",
+   "url": "https://aws.amazon.com/managed-blockchain/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Managed Grafana",
+   "categories": [],
+   "description": "Scalable, secure, and highly available data visualization for your operational metrics, logs, and traces",
+   "url": "https://aws.amazon.com/grafana/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Managed Service for Prometheus",
+   "categories": [],
+   "description": "Highly available, secure, and managed monitoring for your containers",
+   "url": "https://aws.amazon.com/prometheus/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Managed Streaming for Apache Kafka (MSK)",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Fully managed Apache Kafka service",
+   "url": "https://aws.amazon.com/msk/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Managed Workflows for Apache Airflow (MWAA)",
+   "categories": [
+    "Application Integration"
+   ],
+   "description": "Highly available, secure, and managed workflow orchestration for Apache Airflow",
+   "url": "https://aws.amazon.com/managed-workflows-for-apache-airflow/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "Amazon MemoryDB",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Valkey- and Redis OSS-compatible, durable, in-memory database service for ultra-fast performance",
+   "url": "https://aws.amazon.com/memorydb/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Monitron",
+   "categories": [],
+   "description": "Reduce unplanned equipment downtime with predictive maintenance and machine learning",
+   "url": "https://aws.amazon.com/monitron/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Neptune",
+   "categories": [],
+   "description": "Fully managed graph database service",
+   "url": "https://aws.amazon.com/neptune/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Nimble Studio",
+   "categories": [],
+   "description": "Accelerate content creation in the cloud",
+   "url": "https://aws.amazon.com/nimble-studio/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "Amazon Nova",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Cost-effective, customizable, and trusted models for enterprise AI",
+   "url": "https://aws.amazon.com/nova/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Nova Act",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Build fleets of reliable agents to automate production UI workflows at scale",
+   "url": "https://aws.amazon.com/nova/act/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Nova Forge",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Build your own frontier models using Nova",
+   "url": "https://aws.amazon.com/nova/forge/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon OpenSearch Service",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Search, visualize, and analyze up to petabytes of text and unstructured data",
+   "url": "https://aws.amazon.com/opensearch-service/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Personalize",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Elevate customer experiences with ML-powered personalization",
+   "url": "https://aws.amazon.com/personalize/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Pinpoint",
+   "categories": [],
+   "description": "Multichannel marketing communications",
+   "url": "https://aws.amazon.com/pinpoint/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Polly",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Deploy high-quality, natural-sounding human voices in dozens of languages",
+   "url": "https://aws.amazon.com/polly/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Q",
+   "categories": [],
+   "description": "Generative AI-powered assistant, with security and privacy to meet the most stringent enterprise needs",
+   "url": "https://aws.amazon.com/q/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon Quantum Ledger Database (QLDB)",
+   "categories": [],
+   "description": "Fully managed ledger database",
+   "url": "https://aws.amazon.com/qldb/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon QuickSight",
+   "categories": [
+    "Analytics"
+   ],
+   "description": "Fast business analytics service",
+   "url": "https://aws.amazon.com/quicksight/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon RDS",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Managed relational database service for MySQL, PostgreSQL, Oracle, SQL Server, and MariaDB",
+   "url": "https://aws.amazon.com/rds/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon Redshift",
+   "categories": [
+    "Analytics",
+    "Databases"
+   ],
+   "description": "Fast, simple, cost-effective data warehousing",
+   "url": "https://aws.amazon.com/redshift/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Rekognition",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Extract information from images and videos for automated visual analysis at scale",
+   "url": "https://aws.amazon.com/rekognition/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Route 53",
+   "categories": [],
+   "description": "53 Scalable domain name system (DNS)",
+   "url": "https://aws.amazon.com/route53/",
+   "page_updated": "2025-11-18"
+  },
+  {
+   "title": "Amazon S3 Glacier",
+   "categories": [
+    "Storage"
+   ],
+   "description": "Low-cost archive storage in the cloud",
+   "url": "https://aws.amazon.com/glacier/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon SageMaker",
+   "categories": [],
+   "description": "The next generation of Amazon SageMaker is the center for all your data, analytics, and AI",
+   "url": "https://aws.amazon.com/sagemaker/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon SageMaker AI",
+   "categories": [],
+   "description": "Build, train, and deploy machine learning models at scale",
+   "url": "https://aws.amazon.com/sagemaker/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Amazon SageMaker AI",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Build, customize, and deploy AI models at any scale with governance and control at every step",
+   "url": "https://aws.amazon.com/sagemaker-ai/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon SageMaker Ground Truth",
+   "categories": [],
+   "description": "Build accurate ML training datasets",
+   "url": "https://aws.amazon.com/sagemaker/groundtruth/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Security Lake",
+   "categories": [],
+   "description": "Automatically centralize your security data with a few clicks",
+   "url": "https://aws.amazon.com/security-lake/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "Amazon Simple Email Service (SES)",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "High-scale inbound and outbound email",
+   "url": "https://aws.amazon.com/ses/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Simple Notification Service (SNS)",
+   "categories": [
+    "Application Integration"
+   ],
+   "description": "Pub/sub, SMS, email, and mobile push notifications",
+   "url": "https://aws.amazon.com/sns/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Simple Queue Service (SQS)",
+   "categories": [
+    "Application Integration"
+   ],
+   "description": "Managed message queues",
+   "url": "https://aws.amazon.com/sqs/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Simple Storage Service (S3)",
+   "categories": [
+    "Storage"
+   ],
+   "description": "Object storage built to retrieve any amount of data from anywhere",
+   "url": "https://aws.amazon.com/s3/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Textract",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Automatically extract text, handwriting, layout elements, and data from any document",
+   "url": "https://aws.amazon.com/textract/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Timestream",
+   "categories": [
+    "Databases"
+   ],
+   "description": "Fully managed time series database",
+   "url": "https://aws.amazon.com/timestream/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Transcribe",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Convert speech to text with high accuracy",
+   "url": "https://aws.amazon.com/transcribe/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon Translate",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Fluent and accurate machine translation",
+   "url": "https://aws.amazon.com/translate/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Amazon VPC",
+   "categories": [],
+   "description": "Isolated cloud resources",
+   "url": "https://aws.amazon.com/vpc/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon Verified Permissions",
+   "categories": [],
+   "description": "Fine-grained permissions and authorization for your applications",
+   "url": "https://aws.amazon.com/verified-permissions/",
+   "page_updated": "2025-06-17"
+  },
+  {
+   "title": "Amazon WorkMail",
+   "categories": [
+    "Business Applications"
+   ],
+   "description": "Secure email and calendaring",
+   "url": "https://aws.amazon.com/workmail/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon WorkSpaces Applications",
+   "categories": [
+    "End-User Computing (EUC)"
+   ],
+   "description": "Stream desktop applications securely to a browser",
+   "url": "https://aws.amazon.com/appstream2/",
+   "page_updated": "2025-11-11"
+  },
+  {
+   "title": "Amazon WorkSpaces Family",
+   "categories": [
+    "End-User Computing (EUC)"
+   ],
+   "description": "Virtual desktop services for every use case",
+   "url": "https://aws.amazon.com/workspaces/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "Amazon WorkSpaces Thin Client",
+   "categories": [
+    "End-User Computing (EUC)"
+   ],
+   "description": "Reduces costs, simplifies logistics, speeds time to deployment, and works with AWS virtual desktop services",
+   "url": "https://aws.amazon.com/workspaces/thin-client/",
+   "page_updated": "2025-10-17"
+  },
+  {
+   "title": "B2B Data Interchange",
+   "categories": [],
+   "description": "AWS B2B Data Interchange automates the transformation of EDI documents into common data representations such as JSON and XML at scale",
+   "url": "https://aws.amazon.com/b2b-data-interchange/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Elastic Load Balancing (ELB)",
+   "categories": [],
+   "description": "Distribute incoming traffic across multiple targets",
+   "url": "https://aws.amazon.com/elasticloadbalancing/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "FreeRTOS",
+   "categories": [],
+   "description": "Real-time operating system for microcontrollers",
+   "url": "https://aws.amazon.com/freertos/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Kiro",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "The engineering agent for shipping quality code",
+   "url": "https://kiro.dev/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Migration Evaluator (formerly TSO Logic)",
+   "categories": [
+    "Migration"
+   ],
+   "description": "Create a business case for cloud migration",
+   "url": "https://aws.amazon.com/migration-evaluator/",
+   "page_updated": "2025-10-29"
+  },
+  {
+   "title": "NVIDIA GPU-based Amazon EC2 Instances",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Secure and reliable NVIDIA GPU-based compute for AI training and inference at scale",
+   "url": "https://aws.amazon.com/nvidia/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "Red Hat OpenShift Service on AWS",
+   "categories": [],
+   "description": "Managed OpenShift in the cloud",
+   "url": "https://aws.amazon.com/rosa/",
+   "page_updated": "2026-11-09"
+  },
+  {
+   "title": "Strands Agents",
+   "categories": [
+    "Artificial Intelligence (AI)"
+   ],
+   "description": "Open-source toolkit to build production-ready agents with any model, on any cloud",
+   "url": "https://strandsagents.com/",
+   "page_updated": "2026-11-23"
+  },
+  {
+   "title": "VMware Cloud on AWS",
+   "categories": [
+    "Compute"
+   ],
+   "description": "Build a hybrid cloud without custom hardware",
+   "url": "https://aws.amazon.com/vmware/",
+   "page_updated": "2026-11-09"
+  }
+ ]
+}

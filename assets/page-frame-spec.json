@@ -1,0 +1,59 @@
+{
+ "kicker": "Page frame",
+ "title": "Title states the answer to the one question this page asks",
+ "subtitle": "Scope line: Region, environment, what is in and out of this page.",
+ "footer": {
+  "doc": "Document name",
+  "ref": "Page ref",
+  "version": "v0.1",
+  "asof": "auto"
+ },
+ "groups": [
+  {
+   "id": "cloud",
+   "type": "aws-cloud",
+   "label": "AWS Cloud",
+   "x": 170,
+   "y": 108,
+   "w": 1385,
+   "h": 790
+  },
+  {
+   "id": "region",
+   "type": "region",
+   "label": "Region",
+   "parent": "cloud",
+   "x": 190,
+   "y": 150,
+   "w": 1345,
+   "h": 730
+  }
+ ],
+ "nodes": [
+  {
+   "id": "u",
+   "icon": "Users",
+   "label": "Users",
+   "x": 40,
+   "y": 450
+  },
+  {
+   "id": "a",
+   "icon": "none",
+   "label": "Component",
+   "sub": "role in this design",
+   "parent": "region",
+   "x": 520,
+   "y": 450
+  }
+ ],
+ "edges": [
+  {
+   "from": "u",
+   "to": "a",
+   "step": 1,
+   "label": "protocol",
+   "note": "One sentence per numbered step."
+  }
+ ]
+}

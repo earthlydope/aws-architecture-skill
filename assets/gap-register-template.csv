@@ -1,0 +1,2 @@
+id,view,gap,category,severity,evidence,fix,owner,status,date_raised
+G-001,Networking,EXAMPLE: interface endpoints drawn without private DNS or a hybrid resolution path,completeness,Medium,Network page shows AWS PrivateLink endpoints; no Route 53 Resolver inbound/outbound endpoints; on-premises resolves over Direct Connect,Add Route 53 Resolver endpoints and conditional forwarders to the page and the text,,open,YYYY-MM-DD

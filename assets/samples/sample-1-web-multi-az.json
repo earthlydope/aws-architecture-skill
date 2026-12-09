@@ -1,0 +1,402 @@
+{
+ "kicker": "Sample 1 of 2 \u00b7 web application",
+ "title": "A multi-AZ web application keeps serving when one Availability Zone fails",
+ "subtitle": "One Region, one VPC, two Availability Zones. Generic example built with the AWS Architecture skill; not a customer design.",
+ "footer": {
+  "doc": "AWS Architecture skill, sample 1",
+  "ref": "Page 1 of 1",
+  "version": "v1.0",
+  "asof": "auto"
+ },
+ "groups": [
+  {
+   "id": "cloud",
+   "type": "aws-cloud",
+   "label": "AWS Cloud",
+   "x": 170,
+   "y": 108,
+   "w": 1385,
+   "h": 780
+  },
+  {
+   "id": "region",
+   "type": "region",
+   "label": "Region (example)",
+   "parent": "cloud",
+   "x": 320,
+   "y": 150,
+   "w": 1090,
+   "h": 715
+  },
+  {
+   "id": "vpc",
+   "type": "vpc",
+   "label": "VPC 10.0.0.0/16",
+   "parent": "region",
+   "x": 365,
+   "y": 195,
+   "w": 1020,
+   "h": 650
+  },
+  {
+   "id": "aza",
+   "type": "az",
+   "label": "Availability Zone A",
+   "parent": "vpc",
+   "x": 585,
+   "y": 240,
+   "w": 785,
+   "h": 270
+  },
+  {
+   "id": "azb",
+   "type": "az",
+   "label": "Availability Zone B",
+   "parent": "vpc",
+   "x": 585,
+   "y": 540,
+   "w": 785,
+   "h": 270
+  },
+  {
+   "id": "pubA",
+   "type": "public-subnet",
+   "label": "Public subnet",
+   "parent": "aza",
+   "x": 600,
+   "y": 285,
+   "w": 215,
+   "h": 210
+  },
+  {
+   "id": "appA",
+   "type": "private-subnet",
+   "label": "Private subnet (application)",
+   "parent": "aza",
+   "x": 830,
+   "y": 285,
+   "w": 270,
+   "h": 210
+  },
+  {
+   "id": "asgA",
+   "type": "asg",
+   "label": "Auto Scaling group",
+   "parent": "appA",
+   "x": 845,
+   "y": 325,
+   "w": 240,
+   "h": 160
+  },
+  {
+   "id": "dataA",
+   "type": "private-subnet",
+   "label": "Private subnet (data)",
+   "parent": "aza",
+   "x": 1115,
+   "y": 285,
+   "w": 240,
+   "h": 210
+  },
+  {
+   "id": "pubB",
+   "type": "public-subnet",
+   "label": "Public subnet",
+   "parent": "azb",
+   "x": 600,
+   "y": 585,
+   "w": 215,
+   "h": 210
+  },
+  {
+   "id": "appB",
+   "type": "private-subnet",
+   "label": "Private subnet (application)",
+   "parent": "azb",
+   "x": 830,
+   "y": 585,
+   "w": 270,
+   "h": 210
+  },
+  {
+   "id": "asgB",
+   "type": "asg",
+   "label": "Auto Scaling group",
+   "parent": "appB",
+   "x": 845,
+   "y": 625,
+   "w": 240,
+   "h": 160
+  },
+  {
+   "id": "dataB",
+   "type": "private-subnet",
+   "label": "Private subnet (data)",
+   "parent": "azb",
+   "x": 1115,
+   "y": 585,
+   "w": 240,
+   "h": 210
+  },
+  {
+   "id": "acct",
+   "type": "generic",
+   "label": "Account services",
+   "parent": "cloud",
+   "x": 1425,
+   "y": 150,
+   "w": 120,
+   "h": 715
+  }
+ ],
+ "nodes": [
+  {
+   "id": "user",
+   "icon": "User",
+   "label": "Customers",
+   "x": 30,
+   "y": 450
+  },
+  {
+   "id": "r53",
+   "icon": "Amazon Route 53",
+   "label": "Amazon Route 53",
+   "sub": "DNS alias",
+   "x": 225,
+   "y": 290
+  },
+  {
+   "id": "cf",
+   "icon": "Amazon CloudFront",
+   "label": "Amazon CloudFront",
+   "x": 225,
+   "y": 450
+  },
+  {
+   "id": "waf",
+   "icon": "AWS WAF",
+   "label": "AWS WAF",
+   "sub": "web ACL",
+   "x": 225,
+   "y": 610
+  },
+  {
+   "id": "igw",
+   "icon": "res:Amazon-VPC_Internet-Gateway",
+   "label": "Internet gateway",
+   "parent": "region",
+   "x": 337,
+   "y": 450,
+   "label_w": 80
+  },
+  {
+   "id": "alb",
+   "icon": "res:Elastic-Load-Balancing_Application-Load-Balancer",
+   "label": "Application Load Balancer",
+   "parent": "vpc",
+   "x": 470,
+   "y": 450,
+   "label_w": 120
+  },
+  {
+   "id": "natA",
+   "icon": "res:Amazon-VPC_NAT-Gateway",
+   "label": "NAT gateway",
+   "parent": "pubA",
+   "x": 675,
+   "y": 345,
+   "label_w": 100
+  },
+  {
+   "id": "ec2A",
+   "icon": "Amazon EC2",
+   "label": "Amazon EC2",
+   "sub": "application",
+   "parent": "asgA",
+   "x": 937,
+   "y": 362
+  },
+  {
+   "id": "dbA",
+   "icon": "res:Amazon-Aurora-PostgreSQL-Instance",
+   "label": "Aurora writer",
+   "sub": "PostgreSQL-compatible",
+   "parent": "dataA",
+   "x": 1207,
+   "y": 362,
+   "label_w": 150
+  },
+  {
+   "id": "natB",
+   "icon": "res:Amazon-VPC_NAT-Gateway",
+   "label": "NAT gateway",
+   "parent": "pubB",
+   "x": 675,
+   "y": 645,
+   "label_w": 100
+  },
+  {
+   "id": "ec2B",
+   "icon": "Amazon EC2",
+   "label": "Amazon EC2",
+   "sub": "application",
+   "parent": "asgB",
+   "x": 937,
+   "y": 662
+  },
+  {
+   "id": "dbB",
+   "icon": "res:Amazon-Aurora-PostgreSQL-Instance-Alternate",
+   "label": "Aurora reader",
+   "sub": "PostgreSQL-compatible",
+   "parent": "dataB",
+   "x": 1207,
+   "y": 662,
+   "label_w": 150
+  },
+  {
+   "id": "iam",
+   "icon": "AWS Identity and Access Management",
+   "label": "AWS IAM",
+   "parent": "acct",
+   "x": 1457,
+   "y": 200
+  },
+  {
+   "id": "kms",
+   "icon": "AWS Key Management Service",
+   "label": "AWS KMS",
+   "parent": "acct",
+   "x": 1457,
+   "y": 330
+  },
+  {
+   "id": "cw",
+   "icon": "Amazon CloudWatch",
+   "label": "Amazon CloudWatch",
+   "parent": "acct",
+   "x": 1457,
+   "y": 460,
+   "label_w": 110
+  },
+  {
+   "id": "ct",
+   "icon": "AWS CloudTrail",
+   "label": "AWS CloudTrail",
+   "parent": "acct",
+   "x": 1457,
+   "y": 590,
+   "label_w": 110
+  }
+ ],
+ "edges": [
+  {
+   "from": "user",
+   "to": "cf",
+   "step": 1,
+   "label": "HTTPS",
+   "note": "Customers reach the site over HTTPS through Amazon CloudFront."
+  },
+  {
+   "from": "r53",
+   "to": "cf",
+   "style": "dotted",
+   "from_side": "b",
+   "to_side": "t"
+  },
+  {
+   "from": "waf",
+   "to": "cf",
+   "style": "dotted",
+   "from_side": "t",
+   "to_side": "b"
+  },
+  {
+   "from": "cf",
+   "to": "igw",
+   "step": 2,
+   "note": "CloudFront sends cache misses to the VPC through the internet gateway."
+  },
+  {
+   "from": "igw",
+   "to": "alb",
+   "step": 3,
+   "note": "The Application Load Balancer receives the request."
+  },
+  {
+   "from": "alb",
+   "to": "ec2A",
+   "step": 4,
+   "from_side": "r",
+   "to_side": "l",
+   "via": [
+    [
+     822,
+     478
+    ],
+    [
+     822,
+     390
+    ]
+   ],
+   "note": "It spreads requests across the instances in each Availability Zone.",
+   "badge_t": 0.65
+  },
+  {
+   "from": "alb",
+   "to": "ec2B",
+   "step": 4,
+   "from_side": "r",
+   "to_side": "l",
+   "via": [
+    [
+     822,
+     478
+    ],
+    [
+     822,
+     690
+    ]
+   ],
+   "badge_t": 0.65
+  },
+  {
+   "from": "ec2A",
+   "to": "dbA",
+   "step": 5,
+   "label": "SQL",
+   "note": "Application instances write through the Aurora cluster endpoint to the writer."
+  },
+  {
+   "from": "ec2B",
+   "to": "dbB",
+   "step": 6,
+   "label": "SQL",
+   "style": "dashed",
+   "note": "Read-only queries use the reader endpoint, served from the second Availability Zone."
+  },
+  {
+   "from": "dbA",
+   "to": "dbB",
+   "step": 7,
+   "style": "dotted",
+   "from_side": "r",
+   "to_side": "r",
+   "note": "Aurora replicates changes from the writer to the reader.",
+   "via": [
+    [
+     1335,
+     390
+    ],
+    [
+     1335,
+     690
+    ]
+   ],
+   "label": "replication"
+  }
+ ],
+ "notes": [
+  "Check each service and feature for status and Region availability before it goes on a page (references/currency-check.md). NAT gateways give the private subnets outbound access."
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "kicker": "Sample 2 of 2 \u00b7 generative AI agent",
+ "title": "An agent answers employee questions from governed documents and live order data",
+ "subtitle": "One Region. Generic example of the agent pattern; not a customer design. Every service and feature still needs a dated status and Region check.",
+ "footer": {
+  "doc": "AWS Architecture skill, sample 2",
+  "ref": "Page 1 of 1",
+  "version": "v1.0",
+  "asof": "auto"
+ },
+ "groups": [
+  {
+   "id": "cloud",
+   "type": "aws-cloud",
+   "label": "AWS Cloud",
+   "x": 170,
+   "y": 108,
+   "w": 1385,
+   "h": 790
+  },
+  {
+   "id": "region",
+   "type": "region",
+   "label": "Region (example): confirm every service is available here",
+   "parent": "cloud",
+   "x": 190,
+   "y": 150,
+   "w": 1345,
+   "h": 730
+  },
+  {
+   "id": "gov",
+   "type": "generic",
+   "label": "Cross-cutting services",
+   "parent": "region",
+   "x": 215,
+   "y": 715,
+   "w": 520,
+   "h": 150
+  },
+  {
+   "id": "kb",
+   "type": "category:Storage",
+   "label": "Knowledge index",
+   "parent": "region",
+   "x": 790,
+   "y": 615,
+   "w": 440,
+   "h": 235
+  }
+ ],
+ "nodes": [
+  {
+   "id": "user",
+   "icon": "Users",
+   "label": "Employees",
+   "x": 40,
+   "y": 450
+  },
+  {
+   "id": "cog",
+   "icon": "Amazon Cognito",
+   "label": "Amazon Cognito",
+   "sub": "user pool",
+   "parent": "region",
+   "x": 250,
+   "y": 270
+  },
+  {
+   "id": "apigw",
+   "icon": "Amazon API Gateway",
+   "label": "Amazon API Gateway",
+   "parent": "region",
+   "x": 250,
+   "y": 450,
+   "label_w": 130
+  },
+  {
+   "id": "rt",
+   "icon": "AgentCore Runtime",
+   "label": "AgentCore Runtime",
+   "sub": "hosts the agent",
+   "parent": "region",
+   "x": 520,
+   "y": 450,
+   "label_w": 140
+  },
+  {
+   "id": "br",
+   "icon": "Amazon Bedrock",
+   "label": "Amazon Bedrock",
+   "sub": "model inference, Guardrails",
+   "parent": "region",
+   "x": 820,
+   "y": 270,
+   "label_w": 160
+  },
+  {
+   "id": "gw",
+   "icon": "AgentCore Gateway",
+   "label": "AgentCore Gateway",
+   "sub": "tool access",
+   "parent": "region",
+   "x": 820,
+   "y": 450,
+   "label_w": 140
+  },
+  {
+   "id": "fn",
+   "icon": "AWS Lambda",
+   "label": "AWS Lambda",
+   "sub": "order lookup tool",
+   "parent": "region",
+   "x": 1100,
+   "y": 450
+  },
+  {
+   "id": "dsql",
+   "icon": "Amazon Aurora DSQL",
+   "label": "Amazon Aurora DSQL",
+   "sub": "order data",
+   "parent": "region",
+   "x": 1370,
+   "y": 450,
+   "label_w": 140
+  },
+  {
+   "id": "s3v",
+   "icon": "Amazon S3 Vectors",
+   "label": "Amazon S3 Vectors",
+   "sub": "embeddings index",
+   "parent": "kb",
+   "x": 840,
+   "y": 665,
+   "label_w": 130
+  },
+  {
+   "id": "s3",
+   "icon": "Amazon S3",
+   "label": "Amazon S3",
+   "sub": "source documents",
+   "parent": "kb",
+   "x": 1080,
+   "y": 665,
+   "label_w": 130
+  },
+  {
+   "id": "kms",
+   "icon": "AWS KMS",
+   "label": "AWS KMS",
+   "sub": "keys",
+   "parent": "gov",
+   "x": 245,
+   "y": 757,
+   "label_w": 110
+  },
+  {
+   "id": "cw",
+   "icon": "Amazon CloudWatch",
+   "label": "Amazon CloudWatch",
+   "sub": "traces, logs",
+   "parent": "gov",
+   "x": 365,
+   "y": 757,
+   "label_w": 125
+  },
+  {
+   "id": "ct",
+   "icon": "AWS CloudTrail",
+   "label": "AWS CloudTrail",
+   "sub": "audit",
+   "parent": "gov",
+   "x": 485,
+   "y": 757,
+   "label_w": 110
+  },
+  {
+   "id": "gl",
+   "icon": "AWS Greenlight",
+   "label": "AWS Greenlight",
+   "sub": "Preview",
+   "parent": "gov",
+   "x": 625,
+   "y": 757,
+   "label_w": 110
+  }
+ ],
+ "edges": [
+  {
+   "from": "user",
+   "to": "apigw",
+   "step": 1,
+   "label": "HTTPS",
+   "note": "An employee asks a question through the API."
+  },
+  {
+   "from": "cog",
+   "to": "apigw",
+   "step": 2,
+   "style": "dotted",
+   "from_side": "b",
+   "to_side": "t",
+   "note": "API Gateway checks the caller's sign-in token against an Amazon Cognito user pool."
+  },
+  {
+   "from": "apigw",
+   "to": "rt",
+   "step": 3,
+   "label": "invoke",
+   "note": "The request invokes the agent hosted in AgentCore Runtime."
+  },
+  {
+   "from": "rt",
+   "to": "br",
+   "step": 4,
+   "from_side": "t",
+   "to_side": "l",
+   "label": "inference",
+   "note": "The agent calls a model on Amazon Bedrock; Guardrails screen input and output."
+  },
+  {
+   "from": "rt",
+   "to": "gw",
+   "step": 5,
+   "label": "tool calls",
+   "note": "Tool calls go through AgentCore Gateway."
+  },
+  {
+   "from": "gw",
+   "to": "fn",
+   "step": 6,
+   "note": "The gateway invokes the order-lookup function."
+  },
+  {
+   "from": "fn",
+   "to": "dsql",
+   "step": 7,
+   "label": "SQL, IAM auth",
+   "note": "The function reads orders from Amazon Aurora DSQL."
+  },
+  {
+   "from": "rt",
+   "to": "s3v",
+   "step": 8,
+   "from_side": "b",
+   "to_side": "l",
+   "label": "retrieve",
+   "note": "The agent retrieves passages from the S3 Vectors index."
+  },
+  {
+   "from": "s3",
+   "to": "s3v",
+   "step": 9,
+   "style": "dotted",
+   "from_side": "l",
+   "to_side": "r",
+   "label": "embed, index",
+   "note": "Source documents are embedded and written to the index (ingestion job not drawn)."
+  }
+ ],
+ "notes": [
+  "AWS Greenlight is in Preview: a preview feature on a critical path needs a recorded decision and a fallback (references/currency-check.md). The tile has no official icon in the current release."
+ ]
+}

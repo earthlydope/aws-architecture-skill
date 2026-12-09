@@ -1,0 +1,1066 @@
+{
+ "fetched_on": "2026-12-09",
+ "sources": {
+  "maintenance": "https://docs.aws.amazon.com/general/latest/gr/maintenance_services.html",
+  "sunset": "https://docs.aws.amazon.com/general/latest/gr/sunset_services.html",
+  "shutdown": "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html"
+ },
+ "services": [
+  {
+   "service": "AWS App Runner",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/apprunner/latest/dg/apprunner-availability-change.html"
+  },
+  {
+   "service": "AWS Application Discovery Service",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/application-discovery/latest/userguide/application-discovery-service-availability-change.html"
+  },
+  {
+   "service": "Amazon Application Recovery Controller (ARC) \u2013 Readiness Check",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/r53recovery/latest/dg/arc-readiness-availability-change.html"
+  },
+  {
+   "service": "AWS Audit Manager",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/audit-manager/latest/userguide/audit-manager-availability-change.html"
+  },
+  {
+   "service": "Amazon Bedrock Agents Classic",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html"
+  },
+  {
+   "service": "Amazon Chime SDK SIP Media Application",
+   "stage": "maintenance",
+   "announced": "September 29, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/chime-sdk/latest/ag/sip-applications-maintenance-mode.html"
+  },
+  {
+   "service": "Amazon Cloud Directory",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/clouddirectory/latest/developerguide/cloud-directory-availability-change.html"
+  },
+  {
+   "service": "AWS Cloud9",
+   "stage": "maintenance",
+   "announced": "July 25, 2024",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/blogs/devops/how-to-migrate-from-aws-cloud9-to-aws-ide-toolkits-or-aws-cloudshell/"
+  },
+  {
+   "service": "Amazon CloudSearch",
+   "stage": "maintenance",
+   "announced": "July 25, 2024",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/blogs/big-data/transition-from-amazon-cloudsearch-to-amazon-opensearch-service/"
+  },
+  {
+   "service": "AWS CloudTrail \u2013 Lake",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-lake-service-availability-change.html"
+  },
+  {
+   "service": "Amazon CodeCatalyst",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/codecatalyst/latest/userguide/migration.html"
+  },
+  {
+   "service": "Amazon CodeGuru Reviewer",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/codeguru/latest/reviewer-ug/codeguru-reviewer-availability-change.html"
+  },
+  {
+   "service": "Amazon Cognito Sync",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-sync-availability-change.html"
+  },
+  {
+   "service": "Amazon Comprehend \u2013 Topic Modeling, Event Detection, and Prompt Safety Classification",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/comprehend/latest/dg/comprehend-availability-change.html"
+  },
+  {
+   "service": "AWS Directory Service \u2013 Simple AD",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/directoryservice/latest/admin-guide/simple-ad-availability-change.html"
+  },
+  {
+   "service": "Amazon Forecast",
+   "stage": "maintenance",
+   "announced": "July 29, 2024",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/blogs/machine-learning/transition-your-amazon-forecast-usage-to-amazon-sagemaker-canvas/"
+  },
+  {
+   "service": "Amazon Fraud Detector",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/frauddetector/latest/ug/frauddetector-availability-change.html"
+  },
+  {
+   "service": "Amazon FSx File Gateway",
+   "stage": "maintenance",
+   "announced": "October 28, 2024",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/blogs/storage/switch-your-file-share-access-from-amazon-fsx-file-gateway-to-amazon-fsx-for-windows-file-server/"
+  },
+  {
+   "service": "AWS Glue \u2013 Ray jobs",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/glue/latest/dg/awsglue-ray-jobs-availability-change.html"
+  },
+  {
+   "service": "AWS HealthOmics variant and annotation store",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/omics/latest/dev/variant-store-availability-change.html"
+  },
+  {
+   "service": "AWS IoT Device Defender \u2013 Detect",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/iot-device-defender/latest/devguide/dd-detect-availability-change.html"
+  },
+  {
+   "service": "AWS IoT FleetWise",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/iot-fleetwise/latest/developerguide/iotfleetwise-availability-change.html"
+  },
+  {
+   "service": "AWS IoT SiteWise Data Processing Pack",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/iot-sitewise/latest/userguide/iotsitewise-dpp-availability-change.html"
+  },
+  {
+   "service": "AWS IoT SiteWise Monitor",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/iot-sitewise/latest/appguide/iotsitewise-monitor-availability-change.html"
+  },
+  {
+   "service": "Amazon Kendra",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/kendra/latest/dg/kendra-availability-change.html"
+  },
+  {
+   "service": "AWS Mainframe Modernization \u2013 Managed Runtime Environment Experience",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/m2/latest/userguide/mainframe-modernization-availability-change.html"
+  },
+  {
+   "service": "AWS Mainframe Modernization \u2013 Self-Managed Experience",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/m2/latest/userguide/mainframe-modernization-availability-change.html"
+  },
+  {
+   "service": "AWS Management Console \u2013 myApplications",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/aws-myApplications-availability-change.html"
+  },
+  {
+   "service": "AWS Migration Hub",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/migrationhub/latest/ug/migrationhub-availability-change.html"
+  },
+  {
+   "service": "Amazon Monitron",
+   "stage": "maintenance",
+   "announced": "October 31, 2024",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/blogs/machine-learning/maintain-access-and-consider-alternatives-for-amazon-monitron/"
+  },
+  {
+   "service": "AWS .NET Modernization Tools",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/portingassistant/latest/userguide/what-is-porting-assistant.html"
+  },
+  {
+   "service": "Amazon Q Business",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html"
+  },
+  {
+   "service": "Amazon Rekognition \u2013 Streaming Events and Batch Image Content Moderation",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/rekognition/latest/dg/rekognition-streaming-video-analysis-availability-change.html"
+  },
+  {
+   "service": "AWS Resource Groups \u2013 Group Lifecycle Events",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/console/ARG/latest/userguide/resource-groups-gle-availability-change.html"
+  },
+  {
+   "service": "Amazon S3 Glacier Direct",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/solutions/guidance/data-transfer-from-amazon-s3-glacier-vaults-to-amazon-s3/"
+  },
+  {
+   "service": "Amazon S3 Glacier Select",
+   "stage": "maintenance",
+   "announced": "July 25, 2024",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/blogs/storage/how-to-optimize-querying-your-data-in-amazon-s3/"
+  },
+  {
+   "service": "Amazon S3 Object Lambda",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/amazons3-ol-change.html"
+  },
+  {
+   "service": "Amazon S3 Select",
+   "stage": "maintenance",
+   "announced": "July 25, 2024",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/blogs/storage/how-to-optimize-querying-your-data-in-amazon-s3/"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 A2I",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Clarify",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-availability-change.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Debugger",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-debugger-change.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 GeoSpatial",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/geospatial.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Ground Truth",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/sms.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Model Monitor",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor-availability-change.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Role Manager",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/role-manager-availability-change.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Studio Lab",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/studio-lab-availability-change.html"
+  },
+  {
+   "service": "AWS Service Catalog \u2013 Application Registry",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/servicecatalog/latest/arguide/app-registry-availability-change.html"
+  },
+  {
+   "service": "Amazon Simple Notification Service (Amazon SNS) \u2013 Message Data Protection (MDP)",
+   "stage": "maintenance",
+   "announced": "March 31, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/sns/latest/dg/sns-message-data-protection-availability-change.html"
+  },
+  {
+   "service": "AWS Systems Manager \u2013 Application Manager",
+   "stage": "maintenance",
+   "announced": "June 30, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/systems-manager/latest/userguide/application-manager-availability-change.html"
+  },
+  {
+   "service": "AWS Systems Manager Change Manager",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/systems-manager/latest/userguide/change-manager-availability-change.html"
+  },
+  {
+   "service": "AWS Systems Manager Incident Manager",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/incident-manager/latest/userguide/incident-manager-availability-change.html"
+  },
+  {
+   "service": "AWS Thinkbox Deadline 10",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://aws.amazon.com/thinkbox-deadline/"
+  },
+  {
+   "service": "Amazon Timestream for LiveAnalytics",
+   "stage": "maintenance",
+   "announced": "June 20, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/timestream/latest/developerguide/timestream-for-influxdb.html"
+  },
+  {
+   "service": "AWS Usage Report",
+   "stage": "maintenance",
+   "announced": "October 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html"
+  },
+  {
+   "service": "Amazon WorkSpaces \u2013 PCoIP Web Access",
+   "stage": "maintenance",
+   "announced": "November 7, 2025",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/workspaces/latest/userguide/amazon-workspaces-web-access.html"
+  },
+  {
+   "service": "Amazon WorkSpaces Secure Browser",
+   "stage": "maintenance",
+   "announced": "September 29, 2026",
+   "end_of_support": "",
+   "alternative": "",
+   "link": "https://docs.aws.amazon.com/workspaces-web/latest/adminguide/workspaces-secure-browser-maintenance-mode.html"
+  },
+  {
+   "service": "AWS Backint Agent for SAP ASE",
+   "stage": "sunset",
+   "announced": "September 29, 2026",
+   "end_of_support": "September 29, 2027",
+   "alternative": "SAP ASE native Amazon S3 backup (recommended). Also: Amazon S3 File Gateway, or third-party backup tools.<br />For details, see AWS Backint Agent for SAP ASE end of support.",
+   "link": "https://docs.aws.amazon.com/sap/latest/sap-AnyDB/ase-backint-end-of-support.html"
+  },
+  {
+   "service": "Amazon DevOps Guru",
+   "stage": "sunset",
+   "announced": "September 29, 2026",
+   "end_of_support": "September 29, 2027",
+   "alternative": "For anomaly detection and alerting: Amazon CloudWatch. For investigating operational issues: AWS DevOps Agent.<br />For details, see Amazon DevOps Guru end of support.",
+   "link": "https://docs.aws.amazon.com/devops-guru/latest/userguide/devops-guru-end-of-support.html"
+  },
+  {
+   "service": "AWS Infrastructure Composer",
+   "stage": "sunset",
+   "announced": "September 29, 2026",
+   "end_of_support": "December 7, 2026",
+   "alternative": "AWS Toolkit for Visual Studio Code (Infrastructure Composer visual authoring stays available in the IDE).<br />For details, see AWS Infrastructure Composer availability change guide.",
+   "link": "https://docs.aws.amazon.com/infrastructure-composer/latest/dg/composer-availability-change.html"
+  },
+  {
+   "service": "Amazon Managed Blockchain",
+   "stage": "sunset",
+   "announced": "September 29, 2026",
+   "end_of_support": "September 29, 2027",
+   "alternative": "For Amazon Managed Blockchain (AMB) Access (Ethereum, Bitcoin, or Polygon): self-managed nodes on AWS or a third-party node provider. For Amazon Managed Blockchain Query: a managed blockchain data provider. For Hyperledger Fabric: another managed Fabric network, self-managed Fabric on Amazon EC2 or Amazon EKS, or an AWS database.<br />For details, see Amazon Managed Blockchain end of support.",
+   "link": "https://docs.aws.amazon.com/managed-blockchain/latest/hyperledger-fabric-dev/managed-blockchain-end-of-support.html"
+  },
+  {
+   "service": "AWS Managed Services (AMS) Advanced",
+   "stage": "sunset",
+   "announced": "June 30, 2026",
+   "end_of_support": "June 30, 2027",
+   "alternative": "Choose by need: AWS Managed Services (AMS) Accelerate; AWS Support Plan \u2013 Unified Operations; AWS Partner-led managed services; or self-managed with native AWS services.<br />For details, see AWS Managed Services (AMS) Advanced sunset plan.",
+   "link": "https://docs.aws.amazon.com/managedservices/latest/userguide/SunsetPlan.html"
+  },
+  {
+   "service": "Amazon Q Developer IDE plugins",
+   "stage": "sunset",
+   "announced": "April 30, 2026",
+   "end_of_support": "April 30, 2027",
+   "alternative": "Kiro, an agentic IDE from AWS.<br />For details, see Amazon Q Developer IDE plugins end of support on the AWS DevOps Blog.",
+   "link": "https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/"
+  },
+  {
+   "service": "Amazon RDS Custom for Oracle",
+   "stage": "sunset",
+   "announced": "March 31, 2026",
+   "end_of_support": "March 31, 2027",
+   "alternative": "Self-managed Oracle on Amazon EC2.<br />For details, see Amazon RDS Custom for Oracle availability guide.",
+   "link": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/RDS-Custom-for-Oracle-end-of-support.html"
+  },
+  {
+   "service": "AWS re:Post Private",
+   "stage": "sunset",
+   "announced": "June 30, 2026",
+   "end_of_support": "June 30, 2027",
+   "alternative": "For private internal Q&A: Stack Overflow for Teams (now Stack Internal). For the public AWS builder community: AWS Builder Center.<br />For details, see AWS re:Post Private end of support.",
+   "link": "https://docs.aws.amazon.com/repostprivate/latest/userguide/repost-private-end-of-support.html"
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Profiler",
+   "stage": "sunset",
+   "announced": "June 30, 2026",
+   "end_of_support": "June 30, 2027",
+   "alternative": "Use both: PyTorch or TensorFlow profiler with TensorBoard for training performance; Amazon CloudWatch for system resource monitoring.<br />For details, see Amazon SageMaker AI \u2013 Profiler availability change.",
+   "link": "https://docs.aws.amazon.com/sagemaker/latest/dg/profiler-availability-change.html"
+  },
+  {
+   "service": "AWS Service Management Connector",
+   "stage": "sunset",
+   "announced": "March 31, 2026",
+   "end_of_support": "March 31, 2027",
+   "alternative": "Choose by need: AWS Partner solutions, or direct integration with the AWS SDKs. For Security Hub CSPM: its built-in Jira Cloud and ServiceNow integrations.<br />For details, see AWS Service Management Connector availability change guide.",
+   "link": "https://docs.aws.amazon.com/smc/latest/ag/smc-end-of-support.html"
+  },
+  {
+   "service": "Amazon WorkMail",
+   "stage": "sunset",
+   "announced": "March 31, 2026",
+   "end_of_support": "March 31, 2027",
+   "alternative": "Third-party email providers, such as Kopano Cloud, Zoho Mail, or Zoom Mail.<br />For details, see Amazon WorkMail availability change guide.",
+   "link": "https://docs.aws.amazon.com/workmail/latest/adminguide/workmail-end-of-support.html"
+  },
+  {
+   "service": "Amazon WorkSpaces \u2013 PCoIP",
+   "stage": "sunset",
+   "announced": "June 30, 2026",
+   "end_of_support": "June 30, 2027",
+   "alternative": "Amazon DCV (WorkSpaces streaming protocol).<br />For details, see Amazon WorkSpaces \u2013 PCoIP end of support.",
+   "link": "https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-pcoip-end-of-support.html"
+  },
+  {
+   "service": "Amazon WorkSpaces \u2013 Pool",
+   "stage": "sunset",
+   "announced": "June 30, 2026",
+   "end_of_support": "June 30, 2027",
+   "alternative": "Amazon WorkSpaces Applications.<br />For details, see Amazon WorkSpaces \u2013 Pool end of support.",
+   "link": "https://docs.aws.amazon.com/workspaces/latest/adminguide/wsp-pools-end-of-support.html"
+  },
+  {
+   "service": "Amazon WorkSpaces \u2013 Thin Client",
+   "stage": "sunset",
+   "announced": "March 31, 2026",
+   "end_of_support": "March 31, 2027",
+   "alternative": "Third-party thin-client devices from AWS Partners that support Amazon WorkSpaces.<br />For details, see Amazon WorkSpaces \u2013 Thin Client availability change guide.",
+   "link": "https://docs.aws.amazon.com/workspaces-thin-client/latest/ug/workspacesthinclient-end-of-support.html"
+  },
+  {
+   "service": "AWS App Mesh",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "September 30, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Application Discovery Service (Discovery Connector)",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "November 17, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Backup Storage Service",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "June 12, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS BugBust",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "August 13, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Chime",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "February 20, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Chime SDK \u2013 Carrier Voice Focus",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "June 30, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Chime SDK \u2013 Proxy Sessions",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "April 7, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "CloudEndure DR \u2013 GovCloud (CEDR)",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 1, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon CloudWatch Evidently",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 17, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS CodeStar",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "July 25, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Connect Customer Voice ID",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Database Migration Service Fleet Advisor",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS DataSync Discovery",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS DeepComposer",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "September 17, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS DeepLens",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "January 31, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Elastic Transcoder",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "November 13, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Elemental MediaLive and MediaPackage \u2013 Isolated Regions",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "June 30, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Elemental MediaStore",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "November 12, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon FinSpace",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 7, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Inspector Classic",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS IoT 1-Click",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "January 29, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS IoT Analytics",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "December 15, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Fleet Hub for AWS IoT Device Management",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 18, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS IoT Events",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS IoT Greengrass V1",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 7, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS IoT RoboRunner",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "March 14, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS IoT Things Graph",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "November 9, 2022",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS IQ",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Kinesis Data Analytics for SQL",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "January 27, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Governed Tables in AWS Lake Formation",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "December 31, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Lookout for Equipment",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 7, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Lookout for Metrics",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 10, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Lookout for Vision",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 31, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Lumberyard",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 1, 2021",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Mainframe Modernization Application Testing",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 7, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Mechanical Turk",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "September 29, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Mobile Hub",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 31, 2021",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS NICE EnginFrame",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "September 25, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Nimble Studio",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "June 30, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS OpsWorks",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 1, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS OpsWorks for Chef Automate",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 1, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS OpsWorks for Puppet Enterprise",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 1, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS OpsWorks Stacks",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 1, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Panorama",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Pinpoint",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 30, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Private 5G",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 20, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Proton",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 7, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Quantum Ledger Database (Amazon QLDB)",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "July 31, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon RDS on VMware",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "May 1, 2022",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Rekognition Person Pathing",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 31, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS RoboMaker",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "September 10, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon SageMaker AI \u2013 Ground Truth Plus",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "June 30, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Server Migration Service",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "April 1, 2023",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS SimSpace Weaver",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "March 31, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Snowball Edge",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "November 12, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Snowblade",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "November 12, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS Snowmobile",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "March 14, 2024",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon Sumerian",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "March 1, 2023",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "AWS WAF Classic",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "October 7, 2026",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon WorkDocs",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "April 25, 2025",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon WorkLink",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "November 30, 2021",
+   "alternative": "",
+   "link": ""
+  },
+  {
+   "service": "Amazon WorkSpaces Application Manager",
+   "stage": "shutdown",
+   "announced": "",
+   "end_of_support": "September 1, 2023",
+   "alternative": "",
+   "link": ""
+  }
+ ]
+}

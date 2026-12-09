@@ -1,0 +1,2 @@
+service,feature_or_sku,category,role_in_design,status,source_url,page_date,checked_on,regions_required,region_available,end_of_support,current_name_note,critical_path,decision_or_risk,icon_file,icon_release
+Amazon S3 Vectors,vector bucket and index,Storage,embeddings index for retrieval,GA,https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-s3-vectors-generally-available,2025-12-02,YYYY-MM-DD,eu-west-2,EXAMPLE: check the S3 Vectors Region list,,,yes,EXAMPLE ROW: replace with your own check,Amazon-Simple-Storage-Service_S3-Vectors,2026-07-31
